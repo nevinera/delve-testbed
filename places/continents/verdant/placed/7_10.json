@@ -2,218 +2,6 @@
  "version": 2,
  "objects": [
   {
-   "id": "objp8ru7",
-   "type": "built:b16e224c",
-   "at": [
-    15871.07,
-    20500.74
-   ],
-   "y": 12,
-   "yaw": 6.1087,
-   "scale": 1,
-   "template": "bstru061",
-   "footprint": {
-    "rect": [
-     5.94,
-     1.6
-    ]
-   },
-   "height": 9.1
-  },
-  {
-   "id": "objxjgln",
-   "type": "built:b16e224c",
-   "at": [
-    15851.86,
-    20497.35
-   ],
-   "y": 12,
-   "yaw": 6.1087,
-   "scale": 1,
-   "template": "bstru061",
-   "footprint": {
-    "rect": [
-     5.94,
-     1.6
-    ]
-   },
-   "height": 9.1
-  },
-  {
-   "id": "objwhng4",
-   "type": "built:b1hq7w6l",
-   "at": [
-    15867.82,
-    20487.47
-   ],
-   "y": 12,
-   "yaw": 5.3087,
-   "scale": 1,
-   "template": "bstru061",
-   "footprint": {
-    "outlines": [
-     [
-      [
-       -6.95,
-       -0.4
-      ],
-      [
-       -2.5,
-       -1
-      ],
-      [
-       2.5,
-       -1
-      ],
-      [
-       7.07,
-       -0.8
-      ],
-      [
-       7.07,
-       0
-      ],
-      [
-       6.4,
-       3.75
-      ],
-      [
-       -1.6,
-       3.75
-      ],
-      [
-       -6.48,
-       3.4
-      ],
-      [
-       -6.95,
-       0.4
-      ]
-     ],
-     [
-      [
-       -4.51,
-       -2.66
-      ],
-      [
-       4.35,
-       -4.22
-      ],
-      [
-       4.51,
-       -3.34
-      ],
-      [
-       -4.35,
-       -1.78
-      ]
-     ],
-     [
-      [
-       -2.32,
-       4.34
-      ],
-      [
-       -2.02,
-       3.7
-      ],
-      [
-       4.32,
-       6.66
-      ],
-      [
-       4.02,
-       7.3
-      ]
-     ]
-    ]
-   },
-   "height": 7.58
-  },
-  {
-   "id": "objz3955",
-   "type": "built:b0akm1ql",
-   "at": [
-    15852.7,
-    20486.84
-   ],
-   "y": 12,
-   "yaw": 6.1087,
-   "scale": 1,
-   "template": "bstru061",
-   "footprint": {
-    "open": 5.44
-   },
-   "height": 1.28
-  },
-  {
-   "id": "objw061q",
-   "type": "built:b0a0mucn",
-   "at": [
-    15854.61,
-    20493.27
-   ],
-   "y": 12,
-   "yaw": 6.1087,
-   "scale": 1,
-   "template": "bstru061",
-   "footprint": {
-    "open": 6.44
-   },
-   "height": 1.15
-  },
-  {
-   "id": "obj8mh4g",
-   "type": "built:b191fjtq",
-   "at": [
-    15863.42,
-    20483.65
-   ],
-   "y": 12,
-   "yaw": 6.1087,
-   "scale": 1,
-   "template": "bstru061",
-   "footprint": {
-    "open": 2.18
-   },
-   "height": 0.29
-  },
-  {
-   "id": "objb3m2z",
-   "type": "built:b1rsi7kg",
-   "at": [
-    15852.06,
-    20484.69
-   ],
-   "y": 12.02,
-   "yaw": 6.1087,
-   "scale": 1,
-   "template": "bstru061",
-   "footprint": {
-    "open": 4.24
-   },
-   "height": 0.07
-  },
-  {
-   "id": "objlwwu7",
-   "type": "built:broad009",
-   "at": [
-    15883.81,
-    20500.45
-   ],
-   "y": 11,
-   "yaw": 0.3255,
-   "scale": 1,
-   "template": "bstru061",
-   "footprint": {
-    "rect": [
-     15.72,
-     10.4
-    ]
-   },
-   "height": 3.63
-  },
-  {
    "id": "objzicdt",
    "type": "built:b1s7wgg6",
    "at": [
@@ -995,120 +783,180 @@
     ]
    },
    "height": 10.665
+  },
+  {
+   "id": "obj01x4o",
+   "type": "built:b1hq7w6l",
+   "at": [
+    15862.26,
+    20484.35
+   ],
+   "y": 11,
+   "yaw": 5.6577,
+   "scale": 1,
+   "template": "bfur0053",
+   "footprint": {
+    "outlines": [
+     [
+      [
+       -6.95,
+       -0.4
+      ],
+      [
+       -2.5,
+       -1
+      ],
+      [
+       2.5,
+       -1
+      ],
+      [
+       7.07,
+       -0.8
+      ],
+      [
+       7.07,
+       0
+      ],
+      [
+       6.4,
+       3.75
+      ],
+      [
+       -1.6,
+       3.75
+      ],
+      [
+       -6.48,
+       3.4
+      ],
+      [
+       -6.95,
+       0.4
+      ]
+     ],
+     [
+      [
+       -4.51,
+       -2.66
+      ],
+      [
+       4.35,
+       -4.22
+      ],
+      [
+       4.51,
+       -3.34
+      ],
+      [
+       -4.35,
+       -1.78
+      ]
+     ],
+     [
+      [
+       -2.32,
+       4.34
+      ],
+      [
+       -2.02,
+       3.7
+      ],
+      [
+       4.32,
+       6.66
+      ],
+      [
+       4.02,
+       7.3
+      ]
+     ]
+    ]
+   },
+   "height": 7.58
+  },
+  {
+   "id": "objcota0",
+   "type": "built:b0akm1ql",
+   "at": [
+    15847.84,
+    20488.92
+   ],
+   "y": 11,
+   "yaw": 0.1745,
+   "scale": 1,
+   "template": "bfur0053",
+   "footprint": {
+    "open": 5.44
+   },
+   "height": 1.28
+  },
+  {
+   "id": "objog4zn",
+   "type": "built:b0a0mucn",
+   "at": [
+    15851.84,
+    20494.31
+   ],
+   "y": 11,
+   "yaw": 0.1745,
+   "scale": 1,
+   "template": "bfur0053",
+   "footprint": {
+    "open": 6.44
+   },
+   "height": 1.15
+  },
+  {
+   "id": "obj1upmb",
+   "type": "built:b191fjtq",
+   "at": [
+    15856.82,
+    20482.26
+   ],
+   "y": 11,
+   "yaw": 0.1745,
+   "scale": 1,
+   "template": "bfur0053",
+   "footprint": {
+    "open": 2.18
+   },
+   "height": 0.29
+  },
+  {
+   "id": "objhuxdk",
+   "type": "built:b1rsi7kg",
+   "at": [
+    15851.37,
+    20480.18
+   ],
+   "y": 11,
+   "yaw": 0.1745,
+   "scale": 1,
+   "template": "bfur0053",
+   "footprint": {
+    "open": 4.24
+   },
+   "height": 0.07
+  },
+  {
+   "id": "objjsd7v",
+   "type": "built:b1rsi7kg",
+   "at": [
+    15846.51,
+    20487.13
+   ],
+   "y": 11,
+   "yaw": 0.1745,
+   "scale": 1,
+   "template": "bfur0053",
+   "footprint": {
+    "open": 4.24
+   },
+   "height": 0.07
   }
  ],
  "slabs": [
-  {
-   "id": "slabeduz",
-   "at": [
-    15873.91,
-    12,
-    20504.79
-   ],
-   "turn": [
-    170,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     10,
-     0
-    ],
-    [
-     10,
-     2.14
-    ],
-    [
-     0,
-     2
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#6a665e",
-    "preset": "stoneBlocks"
-   },
-   "template": "bstru061"
-  },
-  {
-   "id": "slabvvvf",
-   "at": [
-    15873.91,
-    12,
-    20504.79
-   ],
-   "turn": [
-    170,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     18,
-     0
-    ],
-    [
-     36,
-     0
-    ],
-    [
-     36,
-     2.5
-    ],
-    [
-     18,
-     2.25
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#6a665e",
-    "preset": "stoneBlocks"
-   },
-   "template": "bstru061"
-  },
-  {
-   "id": "slabs1pw",
-   "at": [
-    15848.96,
-    12,
-    20482.12
-   ],
-   "turn": [
-    170,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     6,
-     0
-    ],
-    [
-     6,
-     30
-    ],
-    [
-     0,
-     30
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#6a665e",
-    "preset": "stoneBlocks"
-   },
-   "template": "bstru061"
-  },
   {
    "id": "slab1lav",
    "at": [
@@ -3454,6 +3302,29 @@
    "thickness": 1,
    "surface": "woodgrain",
    "template": "bstru089"
+  }
+ ],
+ "structures": [
+  {
+   "id": "strcvk3n",
+   "structure": "bstk0051",
+   "at": [
+    15856.18,
+    11,
+    20501.67
+   ],
+   "turn": 350,
+   "template": "bfur0053",
+   "tiles": [
+    [
+     61,
+     80
+    ],
+    [
+     62,
+     80
+    ]
+   ]
   }
  ]
 }
