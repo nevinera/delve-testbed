@@ -2,165 +2,6 @@
  "version": 2,
  "objects": [
   {
-   "id": "obji48gm",
-   "type": "built:b1s7wgg6",
-   "at": [
-    18699.62,
-    20223.62
-   ],
-   "y": 8.8,
-   "yaw": 1.7453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "rect": [
-     3.6,
-     6.8
-    ]
-   },
-   "height": 0.8
-  },
-  {
-   "id": "objpmn8w",
-   "type": "built:b178bwrc",
-   "at": [
-    18696.44,
-    20217.07
-   ],
-   "y": 8.8,
-   "yaw": 1.7453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "rect": [
-     4,
-     3.4
-    ]
-   },
-   "height": 1
-  },
-  {
-   "id": "objgur0y",
-   "type": "built:b1ejatcf",
-   "at": [
-    18701.77,
-    20215.63
-   ],
-   "y": 8.8,
-   "yaw": 1.7453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "rect": [
-     2.05,
-     2.26
-    ]
-   },
-   "height": 2.75
-  },
-  {
-   "id": "objyevs5",
-   "type": "built:b0btue39",
-   "at": [
-    18712.05,
-    20224.98
-   ],
-   "y": 7.8,
-   "yaw": 2.1453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "rect": [
-     11.97,
-     3.4
-    ]
-   },
-   "height": 3.3
-  },
-  {
-   "id": "objrahxs",
-   "type": "built:b1qouj03",
-   "at": [
-    18709.96,
-    20213.17
-   ],
-   "y": 7.8,
-   "yaw": 1.7453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "open": 1.81
-   },
-   "height": 0.4
-  },
-  {
-   "id": "objhr50w",
-   "type": "built:b1r8tqe1",
-   "at": [
-    18697.97,
-    20231.53
-   ],
-   "y": 7.8,
-   "yaw": 1.7453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "open": 2.04
-   },
-   "height": 0.4
-  },
-  {
-   "id": "objq1nre",
-   "type": "built:b1aw4kod",
-   "at": [
-    18707.3,
-    20209.57
-   ],
-   "y": 7.8,
-   "yaw": 1.7453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "rect": [
-     2.2,
-     1.8
-    ]
-   },
-   "height": 10.1
-  },
-  {
-   "id": "objy1at3",
-   "type": "built:bwood006",
-   "at": [
-    18709.61,
-    20228.46
-   ],
-   "y": 7.8,
-   "yaw": 1.7453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "open": 1.26
-   },
-   "height": 5
-  },
-  {
-   "id": "objnp7l5",
-   "type": "built:bwood006",
-   "at": [
-    18692.18,
-    20210.21
-   ],
-   "y": 7.8,
-   "yaw": 1.7453,
-   "scale": 1,
-   "template": "bstru090",
-   "footprint": {
-    "open": 1.26
-   },
-   "height": 5
-  },
-  {
    "id": "objy6dy5",
    "type": "built:b1s7wgg6",
    "at": [
@@ -1779,695 +1620,117 @@
     ]
    },
    "height": 2.83
+  },
+  {
+   "id": "objvrhi0",
+   "type": "built:b1s7wgg6",
+   "at": [
+    18722.62,
+    20214.93
+   ],
+   "y": 7.68,
+   "yaw": 6.1097,
+   "scale": 1,
+   "template": "bfur0054",
+   "footprint": {
+    "rect": [
+     3.6,
+     6.8
+    ]
+   },
+   "height": 0.8
+  },
+  {
+   "id": "objp6raz",
+   "type": "built:bband005",
+   "at": [
+    18720.72,
+    20225.76
+   ],
+   "y": 7.68,
+   "yaw": 2.9677,
+   "scale": 1,
+   "template": "bfur0054",
+   "footprint": {
+    "open": 3.41
+   },
+   "height": 1.1
+  },
+  {
+   "id": "obj7btap",
+   "type": "built:b1b2tcrz",
+   "at": [
+    18727.19,
+    20221.31
+   ],
+   "y": 7.68,
+   "yaw": 4.5387,
+   "scale": 1,
+   "template": "bfur0054",
+   "footprint": {
+    "rect": [
+     4,
+     3
+    ]
+   },
+   "height": 4.3
+  },
+  {
+   "id": "objm2v2y",
+   "type": "built:b1559ckm",
+   "at": [
+    18725.67,
+    20223.58
+   ],
+   "y": 7.68,
+   "yaw": 4.5387,
+   "scale": 1,
+   "template": "bfur0054",
+   "footprint": {
+    "open": 1.2
+   },
+   "height": 1.3
+  },
+  {
+   "id": "objn04df",
+   "type": "built:b178bwrc",
+   "at": [
+    18717.7,
+    20214.06
+   ],
+   "y": 7.68,
+   "yaw": 4.5387,
+   "scale": 1,
+   "template": "bfur0054",
+   "footprint": {
+    "rect": [
+     4,
+     3.4
+    ]
+   },
+   "height": 1
+  },
+  {
+   "id": "objotcpj",
+   "type": "built:b1ejatcf",
+   "at": [
+    18714.23,
+    20225.13
+   ],
+   "y": 7.68,
+   "yaw": 4.5387,
+   "scale": 1,
+   "template": "bfur0054",
+   "footprint": {
+    "rect": [
+     2.05,
+     2.26
+    ]
+   },
+   "height": 2.75
   }
  ],
  "slabs": [
-  {
-   "id": "slabgtxy",
-   "at": [
-    18698.13,
-    8.8,
-    20228.45
-   ],
-   "turn": [
-    100,
-    0,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     4.69,
-     -4.69
-    ],
-    [
-     11.31,
-     -4.69
-    ],
-    [
-     16,
-     0
-    ],
-    [
-     16,
-     6.62
-    ],
-    [
-     11.31,
-     11.31
-    ],
-    [
-     4.69,
-     11.31
-    ],
-    [
-     0,
-     6.62
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": "sandstone",
-   "template": "bstru090"
-  },
-  {
-   "id": "slabe6ip",
-   "at": [
-    18692.7,
-    8.8,
-    20224.65
-   ],
-   "turn": [
-    100,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     6.62,
-     0
-    ],
-    [
-     6.62,
-     7
-    ],
-    [
-     0,
-     7
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#e8d4bc",
-    "preset": "sandstone"
-   },
-   "holes": [
-    [
-     [
-      2.31,
-      3.5
-     ],
-     [
-      2.31,
-      5.5
-     ],
-     [
-      4.31,
-      5.5
-     ],
-     [
-      4.31,
-      3.5
-     ]
-    ]
-   ],
-   "template": "bstru090"
-  },
-  {
-   "id": "slabqlc2",
-   "at": [
-    18691.55,
-    8.8,
-    20218.13
-   ],
-   "turn": [
-    55,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     6.63,
-     0
-    ],
-    [
-     6.63,
-     7
-    ],
-    [
-     0,
-     7
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#e8d4bc",
-    "preset": "sandstone"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slab07be",
-   "at": [
-    18695.35,
-    8.8,
-    20212.7
-   ],
-   "turn": [
-    10,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     6.62,
-     0
-    ],
-    [
-     6.62,
-     7
-    ],
-    [
-     0,
-     7
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#e8d4bc",
-    "preset": "sandstone"
-   },
-   "holes": [
-    [
-     [
-      2.31,
-      3.5
-     ],
-     [
-      2.31,
-      5.5
-     ],
-     [
-      4.31,
-      5.5
-     ],
-     [
-      4.31,
-      3.5
-     ]
-    ]
-   ],
-   "template": "bstru090"
-  },
-  {
-   "id": "slaboq53",
-   "at": [
-    18701.87,
-    8.8,
-    20211.55
-   ],
-   "turn": [
-    -35,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     6.63,
-     0
-    ],
-    [
-     6.63,
-     7
-    ],
-    [
-     0,
-     7
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#e8d4bc",
-    "preset": "sandstone"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabm585",
-   "at": [
-    18707.3,
-    8.8,
-    20215.35
-   ],
-   "turn": [
-    -80,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     1.06,
-     0
-    ],
-    [
-     1.06,
-     6.5
-    ],
-    [
-     5.56,
-     6.5
-    ],
-    [
-     5.56,
-     0
-    ],
-    [
-     6.62,
-     0
-    ],
-    [
-     6.62,
-     7
-    ],
-    [
-     0,
-     7
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#e8d4bc",
-    "preset": "sandstone"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabxcmd",
-   "at": [
-    18708.45,
-    8.8,
-    20221.87
-   ],
-   "turn": [
-    235,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     6.63,
-     0
-    ],
-    [
-     6.63,
-     7
-    ],
-    [
-     0,
-     7
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#e8d4bc",
-    "preset": "sandstone"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabmbrc",
-   "at": [
-    18704.65,
-    8.8,
-    20227.3
-   ],
-   "turn": [
-    190,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     6.62,
-     0
-    ],
-    [
-     6.62,
-     7
-    ],
-    [
-     0,
-     7
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#e8d4bc",
-    "preset": "sandstone"
-   },
-   "holes": [
-    [
-     [
-      2.31,
-      3.5
-     ],
-     [
-      2.31,
-      5.5
-     ],
-     [
-      4.31,
-      5.5
-     ],
-     [
-      4.31,
-      3.5
-     ]
-    ]
-   ],
-   "template": "bstru090"
-  },
-  {
-   "id": "slabifvv",
-   "at": [
-    18698.13,
-    8.8,
-    20228.45
-   ],
-   "turn": [
-    145,
-    -90,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     6.63,
-     0
-    ],
-    [
-     6.63,
-     7
-    ],
-    [
-     0,
-     7
-    ]
-   ],
-   "thickness": 1.5,
-   "surface": {
-    "color": "#e8d4bc",
-    "preset": "sandstone"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slab60xi",
-   "at": [
-    18691.33,
-    15.8,
-    20225.53
-   ],
-   "turn": [
-    100,
-    -46.47,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     7.88,
-     0
-    ],
-    [
-     3.94,
-     13.79
-    ]
-   ],
-   "thickness": 0.5,
-   "surface": {
-    "color": "#d89a8a",
-    "preset": "clayTiles"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabuo6p",
-   "at": [
-    18689.96,
-    15.8,
-    20217.77
-   ],
-   "turn": [
-    55,
-    -46.46,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     7.86,
-     0
-    ],
-    [
-     3.93,
-     13.8
-    ]
-   ],
-   "thickness": 0.5,
-   "surface": {
-    "color": "#d89a8a",
-    "preset": "clayTiles"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabrjkb",
-   "at": [
-    18694.47,
-    15.8,
-    20211.33
-   ],
-   "turn": [
-    10,
-    -46.47,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     7.88,
-     0
-    ],
-    [
-     3.94,
-     13.79
-    ]
-   ],
-   "thickness": 0.5,
-   "surface": {
-    "color": "#d89a8a",
-    "preset": "clayTiles"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabpt27",
-   "at": [
-    18702.23,
-    15.8,
-    20209.96
-   ],
-   "turn": [
-    -35,
-    -46.46,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     7.86,
-     0
-    ],
-    [
-     3.93,
-     13.8
-    ]
-   ],
-   "thickness": 0.5,
-   "surface": {
-    "color": "#d89a8a",
-    "preset": "clayTiles"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabbi03",
-   "at": [
-    18708.67,
-    15.8,
-    20214.47
-   ],
-   "turn": [
-    280,
-    -46.47,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     7.88,
-     0
-    ],
-    [
-     3.94,
-     13.79
-    ]
-   ],
-   "thickness": 0.5,
-   "surface": {
-    "color": "#d89a8a",
-    "preset": "clayTiles"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabews0",
-   "at": [
-    18710.04,
-    15.8,
-    20222.23
-   ],
-   "turn": [
-    235,
-    -46.46,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     7.86,
-     0
-    ],
-    [
-     3.93,
-     13.8
-    ]
-   ],
-   "thickness": 0.5,
-   "surface": {
-    "color": "#d89a8a",
-    "preset": "clayTiles"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slabpe88",
-   "at": [
-    18705.53,
-    15.8,
-    20228.67
-   ],
-   "turn": [
-    190,
-    -46.47,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     7.88,
-     0
-    ],
-    [
-     3.94,
-     13.79
-    ]
-   ],
-   "thickness": 0.5,
-   "surface": {
-    "color": "#d89a8a",
-    "preset": "clayTiles"
-   },
-   "template": "bstru090"
-  },
-  {
-   "id": "slab25d6",
-   "at": [
-    18697.77,
-    15.8,
-    20230.04
-   ],
-   "turn": [
-    145,
-    -46.46,
-    0
-   ],
-   "outline": [
-    [
-     0,
-     0
-    ],
-    [
-     7.86,
-     0
-    ],
-    [
-     3.93,
-     13.8
-    ]
-   ],
-   "thickness": 0.5,
-   "surface": {
-    "color": "#d89a8a",
-    "preset": "clayTiles"
-   },
-   "template": "bstru090"
-  },
   {
    "id": "slabd53w",
    "at": [
@@ -3453,6 +2716,29 @@
     ]
    ],
    "template": "bstru055"
+  }
+ ],
+ "structures": [
+  {
+   "id": "strcuisl",
+   "structure": "bstk0052",
+   "at": [
+    18709.85,
+    7.68,
+    20218.27
+   ],
+   "turn": 99.95,
+   "template": "bfur0054",
+   "tiles": [
+    [
+     73,
+     78
+    ],
+    [
+     73,
+     79
+    ]
+   ]
   }
  ]
 }
