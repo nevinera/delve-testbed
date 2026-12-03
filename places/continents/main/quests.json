@@ -526,7 +526,7 @@
           "text": "Rune stones",
           "drops": [
             {
-              "objectKind": "boulder",
+              "objectKind": "built:b10n40qu",
               "area": "arearock",
               "chance": 1,
               "time": 2
@@ -611,7 +611,7 @@
       "objectPools": [
         {
           "id": "shrines",
-          "type": "rubble",
+          "type": "built:b1656z2d",
           "show": 2,
           "spots": [
             {
@@ -620,7 +620,7 @@
                 6
               ],
               "yaw": 0,
-              "scale": 6
+              "scale": 1
             },
             {
               "at": [
@@ -628,7 +628,7 @@
                 -6
               ],
               "yaw": 0.9,
-              "scale": 6
+              "scale": 1
             },
             {
               "at": [
@@ -636,7 +636,7 @@
                 6
               ],
               "yaw": 1.8,
-              "scale": 6
+              "scale": 1
             },
             {
               "at": [
@@ -644,7 +644,7 @@
                 -6
               ],
               "yaw": 2.7,
-              "scale": 6
+              "scale": 1
             },
             {
               "at": [
@@ -652,7 +652,7 @@
                 6
               ],
               "yaw": 3.6,
-              "scale": 6
+              "scale": 1
             },
             {
               "at": [
@@ -660,7 +660,7 @@
                 -6
               ],
               "yaw": 4.5,
-              "scale": 6
+              "scale": 1
             }
           ]
         }
