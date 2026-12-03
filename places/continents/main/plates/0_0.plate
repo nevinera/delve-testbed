@@ -1,257 +1,951 @@
-plate 9 0 0
+plate 10 0 0
+k boulder rock bush thicket stump oakTree built:bvill013 built:bfort002 built:b0y8g1np built:b0y8vjj1 built:broad007 built:b0ux0hq5 built:b0dr84w0 built:b13cx6oy built:b0hayj26 built:b0a3lof3 built:b1ukgv0l built:b09qz2v4 built:b0n4yzg2 built:b0qpgbfq built:b15lwh1u built:b05eb6yk built:b00fgroz built:b1kv8lmp built:b1k19sjs built:b1kb9e8r built:b18cratz built:b0v20e8s built:bhome011 built:b1gac5dt built:bvill005 built:bvill001 built:bvill002 built:bvill009 built:bvill010 built:bvill003 built:bvill004 built:b0s0x0ne built:b0tzf69i built:b1kcy510 built:b0d5xo6l built:b1s0j2wg built:b1doh7fl built:bfort009 built:b0hgmwu3 built:bhome003 built:b05zskmq built:bfort008 built:bvill014 built:bhome012 built:bhome005 built:b0jtc9vu built:b19jnqyc built:b17aar5x built:b1lyhd1t built:b0vej6yg built:b0dgpibe built:b12n4nn4 built:b0ypqb48 built:b0bgt2ve built:b1kk1k67 built:b0oo2700 built:b1oprcgf built:bfarm001 built:b0pvyeh8 built:bvill008 built:b0b7405w built:b1eghxrq built:b16bg509 built:b09g97ot built:b00wso8a built:b1p5drl0 built:b0sgk1od built:b1drxgoo built:b1quk2gv built:bvill015 built:b0ktty1c built:b0vif0r6 built:b0042di0 built:b1emjghy built:b077sbp9 built:b024kkg1 built:b1pxswdq built:b18697i4 built:b0zb7on0 built:b1rnqnus built:b1ejzkid built:b00mlqor built:b0n6tsvx built:b14l3dd5 built:b0kfetk1 built:b0mdrxe4 built:bfort004 built:bfort003 built:b1r8d2tp built:b10z903q built:bvill006 built:b1eh8z72 built:b0zvi3i5 built:b1e79di3 built:b10t7g5h built:bfarm008 built:b1qrrb3m built:b1k15tiy built:bband009 built:b178nk6m built:b03x7jrh built:b0ldoonx built:b12dnele built:b18mtih7 built:b19r3nl7 built:b001devo built:b0po175w built:b04jzoww built:b0a5o5t6 built:b1maj5f9 built:bfort014 built:bband006 built:bband005 built:bband010 built:bband008 built:bband003 built:bband004 built:b0rxq9cd built:bband012 built:b0zjuog2 built:b1s7wgg6 built:bband007 built:bband011 built:bvill016 built:bvill017 built:bvill018 built:bmill005 built:bmill002 built:b06qeii0 built:b0o08xk2 built:b0d5yxe7 built:b0dfyj36 built:b0dpy4s5 built:b0bs0wxc built:b10enz6w built:b118ms9t built:b0f7dczv built:b1559ckm built:b1hq7w6l built:b0akm1ql built:b09qn8no built:b0a0mucn built:b16e224c built:b18rfy4r built:b191fjtq built:b1rsi7kg built:b19bf5ip built:bfort011 built:b178bwrc built:b1f3a0qd built:bcoas010 built:b1he750l built:b1aw4kod built:b1yt8ckp built:b1b2tcrz built:b1ejatcf built:b1e9b7ng built:bmark008 built:b12lf7ly built:b0jwa4yg built:b17g0jjl built:b1qc9tsg built:b15hymtw built:b0ulqiop built:b0x9tw20 built:bcave026 built:b0pvoum5 built:b1pkc5d1 built:bmark003 built:b11yezx6 built:b13ttkuf built:b143t6je built:b14dss8d built:b15gbn31 built:b18kmmx6 built:b1pkm4im built:b15kw64a built:bfort013 built:b0yh355c built:b17vdgmd
 tile 0
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 0 0
+o GqDOAAtoAgMKAqAASkAgKaHqAAHjAgAgAoAEAeFgtblever1AABIAAAiFgobjsibxcAYBAAAAiFgobjzxnelMsD8AGsYFgobjdmx2nPMD8AHjYFgobjau0p2MsGcAIyYFgobj19l1ePMGcAJKYFgobjgul4qMsI8AKpYFgobjd68exPMI8ALjYFgobj2jxesMsLcAM4YFgobj5qdwgPMLcAG/YFgobjrdrjq
+d tblever1 {"colors":[[0.32669844926882186,0.2366048441397297,0.12998969488229956]]}
+d objsibxc {"colors":[[0.4699317402663074,0.45746188946462046,0.4350828901640707]]}
+d objzxnel {"colors":[[0.5732636119245517,0.5348324776030985,0.49074272469086916]]}
+d objdmx2n {"plain":false}
+d objau0p2 {"plain":false}
+d obj19l1e {"plain":false}
+d objgul4q {"plain":false}
+d objd68ex {"plain":false}
+d obj2jxes {"plain":false}
+d obj5qdwg {"plain":false}
+d objrdrjq {"plain":false}
 tile 1
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 1 0
+o NSD6ABrpAgEuDOAAWlAgEmLyAAIpAgLaP6AADqAgIaBGAANkAgOqCWACHlAgFyGuACLlAgBsD8ALxYFgobjsk9uuEMD8AMaYFgobj6h4upBsGcAG3YFgobjissfvEMGcAN6YFgobj933svBsI8AHKYFgobj5f1ezEMI8AGuYFgobjztci8BsLcAJbYFgobjwogzoEMLcALPYFgobjjreo0
+d objsk9uu {"plain":false}
+d obj6h4up {"plain":false}
+d objissfv {"plain":false}
+d obj933sv {"plain":false}
+d obj5f1ez {"plain":false}
+d objztci8 {"plain":false}
+d objwogzo {"plain":false}
+d objjreo0 {"plain":false}
 tile 2
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 2 0
+o BGH+AAIkAgPqJiADqlAgLeBiAC4jAgPeCuACekAgA+LaACwmAgFCNGACHjAgOaOSACZlAg
 tile 3
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 3 0
+o G+LeAD9nAgAiN6AA3kAgNuByACWjAg
 tile 4
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 4 0
+o AWD2ACxjAgHyK2ACvjAgIuKmAE0mAgNCOCACKlAgPmOuAAOiAg
 tile 5
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 5 0
+o OOAeAF4ZAgE6OCAB3tAgOqC6AAenAgNqFSAAqkAgIOGWAAMqAgJuH2AEPmAgG+J2ACrjAgNKN6ACtlAg
 tile 6
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 6 0
+o P2IyADpkAgNWPWAAOiAgMOISACEmAgGKNiACrjAg
 tile 7
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 7 0
 tile 8
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 0 1
+o GiP2ABwtAgEaGeAA8jAgIiNCACTiAg
 tile 9
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 1 1
+o E+AiADkmAgPWA6AAUlAgPWGmAAspAgByLmADNlAgHyBWAC5kAgA+HeAAmnAgEuP6AAMqAg
 tile 10
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 2 1
+o EOHiAB2rAgJ6BWADalAgO2C6AAtlAgMuDGACliAgAqMaACjiAg
 tile 11
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 3 1
+o AaG6AAJnAgDSLCAD5lAgFuOGAAspAgPSPyADEnAgAuEeAAdnAgNCLCAENmAg
 tile 12
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 4 1
+o DGEeABYoAgEGGaAALoAgMeI6AAHlAgN+G2AC0lAgGKMSACvlAgJ2NmACEmAg
 tile 13
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 5 1
+o H6FiADGmAgMeG6AAolAgG+AaACalAgKaC2ACMkAgCqFqAArqAgPuPCACsjAg
 tile 14
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 6 1
+o KOIiAFJXAgJaBCAA/iAgAmDqAAZmAgOeFmADAnAgDSHSADLnAgOOBSACMiAgL2CyACKiAgBWDmACRjAgNCGGACSkAgNiK6ACAjAgKiLWAARoAgA+N+AEbjAg
 tile 15
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 7 1
+o O2EqADklAgGaMeAAKqAgDuCKACNkAgNmFSAAeiAgF6NCAC+lAgOWOyAC9lAg
 tile 16
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 0 2
+o IeLSAF/ZAgFiAuAAhpAgNyAmADnmAgLiPeAD9lAgC6ByACqkAgCIDwAOgYHIDMobjf5lbjD4DwAOgYHIDMobj2c2v7CIEgAOgYHIDMobjr0m58D4EgAOgYHIDMobjwp2jsCIFQAOgYHIDMobj6d4diD4FQAOgYHIDMobj51ufdCIGAAOgYHIDMobjbukqlD4GAAOgYHIDMobjdlnerCIGwAOgYHIDMobjpm33qD4GwAOgYHIDMobj9ued5CIHgAOgYHIDMobjbqtvlD4HgAOgYHIDMobjn2hh2CIIQAOgYHIDMobjgo5arD4IQAOgYHIDMobjv7r8fDAC4APAYHIDMobj4q7hwDADgAQAYHIDMobj7y3n5BwCkARAYHIDMobjmfnl2EQCkASAYHIDMobjzeempCYCoATAYHIDMobj03pzpDoCoATAYHIDMobj0ewp6DAFsAUAYHIDMobj60f4zDAHkAUAYHIDMobjuk22kDAEIAVAYHIEcobjph57vDAGoAVAYHIEcobjc766eCgJQAWAYHIDMobjmn8apDgJQAWAYHIDMobjo4vfjAUDsAXAYHIDMobjbmao6A1EwAXwYHIDMobjnyuptA1HQAYwYHIDMobjh7teiAIGXAZAYHIEUobjblfk9AcGXAXAYHIEUobjn4ac3AIIVAYgYHIEUobj7dp79AcIVAZgYHIEUobjw42elA1GsAYwYHIEUobjih6izA1HAAZwYHIEUobj1k95iA1HUAXwYHIEUobjw5ogpA1HoAYwYHIEUobjtwuhiA1H8AZwYHIEUobj0gmr5AMG0AagYHIEUobjx71h1AMG0AbgYHIEgobjt0v56AMG8AcgYHIEUobjb8vnbAgD3AdAYHIEUobjk0872AgFPAdAYHIEUobj00d1cGqDyAeAYHIDMobjhqdv4GyDgAfAYHIDMobj6hg6wFaDyAgAYHIDMobjy5ndxFoDAAhAYHIEcobjc6zg6FoDAAbAYHIEnobjvtaxdFoDKAigYHIEcobj64vc6FSCuAfAYHIEcobji32orFSDWAjAYHIEcobjniiw7GvDAAkwYHIFsobj154sdGyDSAfAYHIFsobj7u7ugGyCuAfAYHIFsobjpt3mlGADAAlAYHIG8objyfjiyCcJjAmAYHIDMobjcoiniDkJjAmAYHIDMobjgg7l7PACgAnAYHIDMobjsrivfPAC+AoAYHIDMobj7z2p6OQB+ApAYHIDkobju1eejPwB+ApAYHIDkobj21rw7OYFYAWAYHIDMobjooiduPoFYAWAYHIDMobj10fx7MODYAqwYHIDkobj683jvMgFwArAYHIDMobjyzzfoPYCKAsAYHIEkobj7wb2fPYF2AsgYHIEkobj1ck95PqCKAsAYHIEkobjg91btPqF2AsgYHIEkobjgd7ggP8CKAsAYHIEkobjem29fP8F2AsgYHIEkobj1w2s4MaCgAsQYHIEkobjymwmrMaCyAsQYHIEkobjmpjxiMaDEAsQYHIEkobj5xsp7MaDWAsQYHIEkobjkgr8kMSEQAtQYHIEkobj53qm3MQCAAuAYHIF8objch5jzMUCQAvAYHIF8obju6iqtOcGDAmAYHIDMobjsi983PkGDAmAYHIDMobj5kdrcKoAwAwAYFgobj2tuwvAUOMAhAYHIDMobjkerf8AMOWAiAYHIDMobjrz41mAcOWAiAYHIDMobj4iw8sAUOCAiAYHIDMobjj612iAgNaAxAYHIDMobj3o4ggBPNjAywYHIDMobjp9dp7BPNeAzAYHIDkobjizwpxBPNoA0AYHIDkobj5wzygBPNeA1AYHIDVobja11l4AgOoA2AYHIDWobjinbc2AIPQA3AYHIEAobj6eh0oAwPlA4gYHIEAobj6012oAwPQA5AYHIEAobj8kataAwPAA3AYHIE0objlhpd9A4NeAaAYHIE0objh7yozA4NqA6gYHIE0obj7qddgAgOIA7AYHIE0obj71zqdAkPpAmAYHIDMobjd7qwnAIMgAwAYFgobjkosytEtNqA8AYHIDMobjcrxclFbNqA8AYHIDMobjzo6ueGJNqA8AYHIDMobjgc1yxG3NqA8AYHIDMobjt69wvHlNqA8AYHIDMobjvm44oIpOQA9wYHIDMobja7l0vIcNuA+AYHIDMobjhy8phIYPAA/AYHIDMobj37vwtIYPAA/AYHIDTobjg457wIKNwAfAYHIDMobjnddbtEoMgAwAYFgobjjlwk4NgNwBAAYHIDMobjfkl6mNUNkBBAYHIDMobjwa0l0NsNkBBAYHIDMobjbqdnkNUN8BBgYHIDMobj4zwyiNsN8BBgYHIDMobjx9smkNgOYBAAYHIDMobjpgqg4NUOMBBAYHIDMobjznwguNsOMBBAYHIDMobjdentqNUOkBBgYHIDMobjyjo3dNsOkBBgYHIDMobjelvyvOQNeBCAYHIDMobj2glhlNgOEA2AYHIDeobjoxr9uPuN4ArwYHIDMobjrayw4PuOgArwYHIDMobjlx6xkPQNeBDAYHIDMobj2ndfgO4NeBEAYHIDMobje9zdhO4O4AvAYHIDMobj68t5vPAO8AvAYHIDMobj49h4eM4NmAsAYHIEIobjd1unaM4O6AsgYHIEIobjn5t0dNGNdA5AYHIEIobjrqng7NYNmAsAYHIEIobjqts9oNYO6AsgYHIEIobj44de5NmNdA5AYHIEIobj0i96lN4NmAsAYHIEIobjw8egdN4O6AsgYHIEIobjgv6v9OGNdA5AYHIEIobj00ru1OYNmAsAYHIEIobjosnirOYO6AsgYHIEIobjpn3lxOmNdA5AYHIEIobja4t5iO4NmAsAYHIEIobj0lkyjO4O6AsgYHIEIobjx0ig0PGNdA5AYHIEIobj4dgqyPYNmAsAYHIEIobjvruy8PYO6AsgYHIEIobj4aok2PmNdA5AYHIEIobjemsk5MYPwBFQYHIDIobjctawdMIMgAwAYFgobjxevnv
+d objf5lbj {"template":"bstru024","plain":false}
+d obj2c2v7 {"template":"bstru024","plain":false}
+d objr0m58 {"template":"bstru024","plain":false}
+d objwp2js {"template":"bstru024","plain":false}
+d obj6d4di {"template":"bstru024","plain":false}
+d obj51ufd {"template":"bstru024","plain":false}
+d objbukql {"template":"bstru024","plain":false}
+d objdlner {"template":"bstru024","plain":false}
+d objpm33q {"template":"bstru024","plain":false}
+d obj9ued5 {"template":"bstru024","plain":false}
+d objbqtvl {"template":"bstru024","plain":false}
+d objn2hh2 {"template":"bstru024","plain":false}
+d objgo5ar {"template":"bstru024","plain":false}
+d objv7r8f {"template":"bstru024","plain":false}
+d obj4q7hw {"template":"bstru024","plain":false}
+d obj7y3n5 {"template":"bstru024","plain":false}
+d objmfnl2 {"template":"bstru024","plain":false}
+d objzeemp {"template":"bstru024","plain":false}
+d obj03pzp {"template":"bstru024","plain":false}
+d obj0ewp6 {"template":"bstru024","plain":false}
+d obj60f4z {"template":"bstru024","plain":false}
+d objuk22k {"template":"bstru024","plain":false}
+d objph57v {"template":"bstru024","plain":false}
+d objc766e {"template":"bstru024","plain":false}
+d objmn8ap {"template":"bstru024","plain":false}
+d objo4vfj {"template":"bstru024","plain":false}
+d objbmao6 {"template":"bstru024","plain":false}
+d objnyupt {"template":"bstru024","plain":false}
+d objh7tei {"template":"bstru024","plain":false}
+d objblfk9 {"template":"bstru024","plain":false}
+d objn4ac3 {"template":"bstru024","plain":false}
+d obj7dp79 {"template":"bstru024","plain":false}
+d objw42el {"template":"bstru024","plain":false}
+d objih6iz {"template":"bstru024","plain":false}
+d obj1k95i {"template":"bstru024","plain":false}
+d objw5ogp {"template":"bstru024","plain":false}
+d objtwuhi {"template":"bstru024","plain":false}
+d obj0gmr5 {"template":"bstru024","plain":false}
+d objx71h1 {"template":"bstru024","plain":false}
+d objt0v56 {"template":"bstru024","plain":false}
+d objb8vnb {"template":"bstru024","plain":false}
+d objk0872 {"template":"bstru024","plain":false}
+d obj00d1c {"template":"bstru024","plain":false}
+d objhqdv4 {"template":"bstru024","plain":false}
+d obj6hg6w {"template":"bstru024","plain":false}
+d objy5ndx {"template":"bstru024","plain":false}
+d objc6zg6 {"template":"bstru024","plain":false}
+d objvtaxd {"template":"bstru024","plain":false}
+d obj64vc6 {"template":"bstru024","plain":false}
+d obji32or {"template":"bstru024","plain":false}
+d objniiw7 {"template":"bstru024","plain":false}
+d obj154sd {"template":"bstru024","plain":false}
+d obj7u7ug {"template":"bstru024","plain":false}
+d objpt3ml {"template":"bstru024","plain":false}
+d objyfjiy {"template":"bstru024","plain":false}
+d objcoini {"template":"bstru024","plain":false}
+d objgg7l7 {"template":"bstru024","plain":false}
+d objsrivf {"template":"bstru025","plain":false}
+d obj7z2p6 {"template":"bstru025","plain":false}
+d obju1eej {"template":"bstru025","plain":false}
+d obj21rw7 {"template":"bstru025","plain":false}
+d objooidu {"template":"bstru025","plain":false}
+d obj10fx7 {"template":"bstru025","plain":false}
+d obj683jv {"template":"bstru025","plain":false}
+d objyzzfo {"template":"bstru025","plain":false}
+d obj7wb2f {"template":"bstru025","plain":false}
+d obj1ck95 {"template":"bstru025","plain":false}
+d objg91bt {"template":"bstru025","plain":false}
+d objgd7gg {"template":"bstru025","plain":false}
+d objem29f {"template":"bstru025","plain":false}
+d obj1w2s4 {"template":"bstru025","plain":false}
+d objymwmr {"template":"bstru025","plain":false}
+d objmpjxi {"template":"bstru025","plain":false}
+d obj5xsp7 {"template":"bstru025","plain":false}
+d objkgr8k {"template":"bstru025","plain":false}
+d obj53qm3 {"template":"bstru025","plain":false}
+d objch5jz {"template":"bstru025","plain":false}
+d obju6iqt {"template":"bstru025","plain":false}
+d objsi983 {"template":"bstru025","plain":false}
+d obj5kdrc {"template":"bstru025","plain":false}
+d obj2tuwv {"texts":{"east":"KEEP","west":"LARGE"},"plain":false}
+d objkerf8 {"template":"bstru049","plain":false}
+d objrz41m {"template":"bstru049","plain":false}
+d obj4iw8s {"template":"bstru049","plain":false}
+d objj612i {"template":"bstru049","plain":false}
+d obj3o4gg {"template":"bstru049","plain":false}
+d objp9dp7 {"template":"bstru049","plain":false}
+d objizwpx {"template":"bstru049","plain":false}
+d obj5wzyg {"template":"bstru049","plain":false}
+d obja11l4 {"template":"bstru049","plain":false}
+d objinbc2 {"template":"bstru049","plain":false}
+d obj6eh0o {"template":"bstru049","plain":false}
+d obj6012o {"template":"bstru049","plain":false}
+d obj8kata {"template":"bstru049","plain":false}
+d objlhpd9 {"template":"bstru049","plain":false}
+d objh7yoz {"template":"bstru049","plain":false}
+d obj7qddg {"template":"bstru049","plain":false}
+d obj71zqd {"template":"bstru049","plain":false}
+d objd7qwn {"template":"bstru049","plain":false}
+d objkosyt {"texts":{"east":"TALL TOWN HOUSE","west":"TOWN"},"plain":false}
+d objcrxcl {"template":"bstru050","plain":false}
+d objzo6ue {"template":"bstru050","plain":false}
+d objgc1yx {"template":"bstru050","plain":false}
+d objt69wv {"template":"bstru050","plain":false}
+d objvm44o {"template":"bstru050","plain":false}
+d obja7l0v {"template":"bstru050","plain":false}
+d objhy8ph {"template":"bstru050","plain":false}
+d obj37vwt {"template":"bstru050","plain":false}
+d objg457w {"template":"bstru050","plain":false}
+d objnddbt {"template":"bstru050","plain":false}
+d objjlwk4 {"texts":{"east":"STABLE","west":"TOWN"},"plain":false}
+d objfkl6m {"template":"bstru051","plain":false}
+d objwa0l0 {"template":"bstru051","plain":false}
+d objbqdnk {"template":"bstru051","plain":false}
+d obj4zwyi {"template":"bstru051","plain":false}
+d objx9smk {"template":"bstru051","plain":false}
+d objpgqg4 {"template":"bstru051","plain":false}
+d objznwgu {"template":"bstru051","plain":false}
+d objdentq {"template":"bstru051","plain":false}
+d objyjo3d {"template":"bstru051","plain":false}
+d objelvyv {"template":"bstru051","plain":false}
+d obj2glhl {"template":"bstru051","plain":false}
+d objoxr9u {"template":"bstru051","plain":false}
+d objrayw4 {"template":"bstru051","plain":false}
+d objlx6xk {"template":"bstru051","plain":false}
+d obj2ndfg {"template":"bstru051","plain":false}
+d obje9zdh {"template":"bstru051","plain":false}
+d obj68t5v {"template":"bstru051","plain":false}
+d obj49h4e {"template":"bstru051","plain":false}
+d objd1una {"template":"bstru051","plain":false}
+d objn5t0d {"template":"bstru051","plain":false}
+d objrqng7 {"template":"bstru051","plain":false}
+d objqts9o {"template":"bstru051","plain":false}
+d obj44de5 {"template":"bstru051","plain":false}
+d obj0i96l {"template":"bstru051","plain":false}
+d objw8egd {"template":"bstru051","plain":false}
+d objgv6v9 {"template":"bstru051","plain":false}
+d obj00ru1 {"template":"bstru051","plain":false}
+d objosnir {"template":"bstru051","plain":false}
+d objpn3lx {"template":"bstru051","plain":false}
+d obja4t5i {"template":"bstru051","plain":false}
+d obj0lkyj {"template":"bstru051","plain":false}
+d objx0ig0 {"template":"bstru051","plain":false}
+d obj4dgqy {"template":"bstru051","plain":false}
+d objvruy8 {"template":"bstru051","plain":false}
+d obj4aok2 {"template":"bstru051","plain":false}
+d objemsk5 {"template":"bstru051","plain":false}
+d objctawd {"template":"bstru051","plain":false}
+d objxevnv {"texts":{"east":"BARRACKS","west":"TOWN"},"plain":false}
 tile 17
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 1 2
+o E+A+AC6iAgAaBWACwjAgCGC+ACAjAgGSDuAEjnAgAYEIBAQYHIDMobjcwjqcAOD8BBQYHIDMobj4r11fAiD8BBwYHIDMobjpg7m0AOEUBBQYHIDMobj7dfawAiEUBBwYHIDMobj6gh1yBIEIBAQYHIDMobjwvd25A+D8BBQYHIDMobjynq3vBSD8BBwYHIDMobj2nhfzA+EUBBQYHIDMobj02zh5BSEUBBwYHIDMobj4znl1ByDYAqQYHIDkobj9bt7jBgFwBDAYHIDMobjxn69oBQCwBGAYHIEkobj0sf9hA4EoBHAYHIEkobjxn7k7AwEUBIAYHIEkobjfgf3fBEEAA7AYHIEkobjg2n7tBwCAAuAYHIF8obj6w5zkBkCUAHAYHIF8objz7badH8CwBJAYHIDMobjbh323ImCwBJAYHIDMobjvkfteHYB7BKAYHIDMobjlsom1HsB7BKAYHIDMobjll176IAB7BKAYHIDMobjk6ww2IUB7BKAYHIDMobji92ddIoB7BKAYHIDMobjekdmzIADYA2AYHIDeobjithw7I4DIA2AYHIDeobjzhvhjHQEgBLAYHIDMobjvxtp9HwCOBGAYHIEIobj0rxp9IQB8BMAYHIEIobjqo8vhHYDQA+QYHIEIobjn6l0kHwEEBNgYHIEIobjyqdihHwDQBOAYHIEIobj8tk62JIB8BCAYHIEIobja19rsI4CYBIgYHIEIobjmc0p8JYCYBIgYHIEIobjqe1pzJICwA7AYHIEIobj7hle3JADgBPAYHIEIobjda9p9I0DgA6QYHIEIobjovt6lJMDgA6wYHIEIobjcm0osJADgBQAYHIEUobjk91vrHWEHAmAYHIDMobjok35rIKEHAmAYHIDMobjiu5tmHIAwAwAYFgobjr7yclN4BxBKAYHIDMobj15jwhOQBxBKAYHIDMobjz7sp6OoBxBKAYHIDMobjrcmw9PABxBKAYHIDMobj3utfyOoCYBJAYHIDMobj3rr5lOQD4BRAYHIDMobjci65hOcD4BSAYHIDMobjc6rdkOQDQA2AYHIDeobjibpwnOgEYBTgYHIDMobjk1f5lN8EUAagYHIEIobjaplhoN8EKA6AYHIEIobj1xlfaOAByAXAYHIEIobjuwbifN4CEBUAYHIEIobju7nmnPAEKBGgYHIEIobjks5vcPYDAA+wYHIEIobjjzrknPAB0BNAYHIEIobjwpwrkPADYA7AYHIEIobjzkjwcOgERAmAYHIDMobjp2k1mPQERAmAYHIDMobj9mgk1NoAwAwAYFgobjzf1hzEAOABVAYHIDMobjxyw1lEgOMAjAYHIDMobjm6degDYN2AXQYHIEEobjxdqtqDYOKAXQYHIEEobj4o598EAOAAaAYHIEEobjs52vuEAOKA6gYHIEEobj4g6cxEYOABWAYHIE8objvlyu1EoOABXwYHIE8objt53dbEAOABYAYHIE8obj5safoDiOAA3AYHIF0obj0q6bnEMOAA+AYHIF0objigoepEQOABZAYHIGsobjn6himD4NwBaAYHIGsobjqyj2rEYNwBbAYHIGsobjmbor2EIOMBUAYHIGsobj39f0hDoMgAwAYFgobj0zfwpIUNOBKAYHIDMobjlzj2fIsNOBKAYHIDMobj0i8ziIgNoBSAYHIDMobjbrxd8IIMgAwAYFgobjeboetM8OAAhAYHIDMobjpg5enM8PAAhAYHIDMobjksuryN8OAAhAYHIDMobjq76clN8PAAhAYHIDMobj1sekdO8OAAhAYHIDMobjp1lkwO8PAAhAYHIDMobji8yfqMoMgAwAYFgobj7ed1j
+d objcwjqc {"template":"bstru025","plain":false}
+d obj4r11f {"template":"bstru025","plain":false}
+d objpg7m0 {"template":"bstru025","plain":false}
+d obj7dfaw {"template":"bstru025","plain":false}
+d obj6gh1y {"template":"bstru025","plain":false}
+d objwvd25 {"template":"bstru025","plain":false}
+d objynq3v {"template":"bstru025","plain":false}
+d obj2nhfz {"template":"bstru025","plain":false}
+d obj02zh5 {"template":"bstru025","plain":false}
+d obj4znl1 {"template":"bstru025","plain":false}
+d obj9bt7j {"template":"bstru025","plain":false}
+d objxn69o {"template":"bstru025","plain":false}
+d obj0sf9h {"template":"bstru025","plain":false}
+d objxn7k7 {"template":"bstru025","plain":false}
+d objfgf3f {"template":"bstru025","plain":false}
+d objg2n7t {"template":"bstru025","plain":false}
+d obj6w5zk {"template":"bstru025","plain":false}
+d objz7bad {"template":"bstru025","plain":false}
+d objbh323 {"template":"bstru026","plain":false}
+d objvkfte {"template":"bstru026","plain":false}
+d objlsom1 {"template":"bstru026","plain":false}
+d objll176 {"template":"bstru026","plain":false}
+d objk6ww2 {"template":"bstru026","plain":false}
+d obji92dd {"template":"bstru026","plain":false}
+d objekdmz {"template":"bstru026","plain":false}
+d objithw7 {"template":"bstru026","plain":false}
+d objzhvhj {"template":"bstru026","plain":false}
+d objvxtp9 {"texts":{"name":"SHOP"},"template":"bstru026","plain":false}
+d obj0rxp9 {"template":"bstru026","plain":false}
+d objqo8vh {"template":"bstru026","plain":false}
+d objn6l0k {"template":"bstru026","plain":false}
+d objyqdih {"template":"bstru026","plain":false}
+d obj8tk62 {"template":"bstru026","plain":false}
+d obja19rs {"template":"bstru026","plain":false}
+d objmc0p8 {"template":"bstru026","plain":false}
+d objqe1pz {"template":"bstru026","plain":false}
+d obj7hle3 {"template":"bstru026","plain":false}
+d objda9p9 {"template":"bstru026","plain":false}
+d objovt6l {"template":"bstru026","plain":false}
+d objcm0os {"template":"bstru026","plain":false}
+d objk91vr {"template":"bstru026","plain":false}
+d objok35r {"template":"bstru026","plain":false}
+d objiu5tm {"template":"bstru026","plain":false}
+d objr7ycl {"texts":{"east":"STONE SHOP","west":"TOWN"},"plain":false}
+d obj15jwh {"template":"bstru027","plain":false}
+d objz7sp6 {"template":"bstru027","plain":false}
+d objrcmw9 {"template":"bstru027","plain":false}
+d obj3utfy {"template":"bstru027","plain":false}
+d obj3rr5l {"template":"bstru027","plain":false}
+d objci65h {"template":"bstru027","plain":false}
+d objc6rdk {"template":"bstru027","plain":false}
+d objibpwn {"template":"bstru027","plain":false}
+d objk1f5l {"template":"bstru027","plain":false}
+d objaplho {"template":"bstru027","plain":false}
+d obj1xlfa {"template":"bstru027","plain":false}
+d objuwbif {"template":"bstru027","plain":false}
+d obju7nmn {"template":"bstru027","plain":false}
+d objks5vc {"template":"bstru027","plain":false}
+d objjzrkn {"template":"bstru027","plain":false}
+d objwpwrk {"template":"bstru027","plain":false}
+d objzkjwc {"template":"bstru027","plain":false}
+d objp2k1m {"template":"bstru027","plain":false}
+d obj9mgk1 {"template":"bstru027","plain":false}
+d objzf1hz {"texts":{"east":"JETTIED SHOP","west":"TOWN"},"plain":false}
+d objxyw1l {"template":"bstru052","plain":false}
+d objm6deg {"template":"bstru052","plain":false}
+d objxdqtq {"template":"bstru052","plain":false}
+d obj4o598 {"template":"bstru052","plain":false}
+d objs52vu {"template":"bstru052","plain":false}
+d obj4g6cx {"template":"bstru052","plain":false}
+d objvlyu1 {"template":"bstru052","plain":false}
+d objt53db {"template":"bstru052","plain":false}
+d obj5safo {"template":"bstru052","plain":false}
+d obj0q6bn {"template":"bstru052","plain":false}
+d objigoep {"template":"bstru052","plain":false}
+d objn6him {"template":"bstru052","plain":false}
+d objqyj2r {"template":"bstru052","plain":false}
+d objmbor2 {"template":"bstru052","plain":false}
+d obj39f0h {"template":"bstru052","plain":false}
+d obj0zfwp {"texts":{"east":"MAGE'S TOWER","west":"TOWN"},"plain":false}
+d objlzj2f {"template":"bstru053","plain":false}
+d obj0i8zi {"template":"bstru053","plain":false}
+d objbrxd8 {"template":"bstru053","plain":false}
+d objeboet {"texts":{"east":"MARKET BOOTH","west":"TOWN"},"plain":false}
+d objpg5en {"template":"bstru054","plain":false}
+d objksury {"template":"bstru054","plain":false}
+d objq76cl {"template":"bstru054","plain":false}
+d obj1sekd {"template":"bstru054","plain":false}
+d objp1lkw {"template":"bstru054","plain":false}
+d obji8yfq {"template":"bstru054","plain":false}
+d obj7ed1j {"texts":{"east":"MARKET HALL","west":"TOWN"},"plain":false}
 tile 18
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 2 2
+o O6AyACXkAgF6HiAAQmAgPKO6ACajAgB6PeACMiAg
 tile 19
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 3 2
+o ByMWAFBXAgLOCGAAipAgG6IKAAYjAgL6B6ACnkAg
 tile 20
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 4 2
+o KaFCAA2pAgLOFKADJkAgHCGCAA+nAgEGDeACljAgPmHWAAJoAg
 tile 21
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 5 2
+o DaBeAF2ZAgB2BeAAgoAgLuG6AAMpAgKOI6ADCmAgJCA6ACZkAgNOB2AEplAgIuG+ACNlAgF2H2ACbiAgJ2KaAAWmAgHqLuACcjAgACNmACxiAgKmNiACJkAgHGOuACBlAg
 tile 22
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 6 2
+o GWGWAAYjAgPeAuACEjAgN+BWACokAgHyCeACbmAgKCCqACGjAgLODaAAioAgNeDCAC1lAgDGGuAECkAgIqG6ACQlAgIWISAComAgDCMqACLiAgICM6ACLlAg
 tile 23
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 7 2
+o DyHiAFsbAgGWD+AFYYAgC2AqACqjAgHqA+AA3iAgAuNqACEjAgNaOuAAokAg
 tile 24
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 0 3
+o PyKmAA6jAgBSBmACHkAgFKBqACSkAgDuFaACelAgIOKmAAToAgKKP+AAdpAgFQAABFAYHIDIobjdisotM4AQBcAYHIDIobjc7noaNYAQBcAYHIDIobjflhezPQBABdgYHIDIobjgsmlnPoBABdgYHIDIobj2lsjlMYBAArAYHIDIobjf4h5vOgAAAHAYHIDIobjco1ynC4HgBeQYHIDMobjlg5d6C4IIBeQYHIDMobjr6ztxEEHoBfwYHIDMobjnhlimEEIYBfwYHIDMobjburjuDgHQA8AYHIDMobjfwb7gDIIyBgAYHIDMobjnhdvtDwIoBhAYHIDMobjir2ugE4IYA8AYHIDIobjq9978FIHoBiAYHIDIobjpsoqsDIFwAwAYFgobjjcx9mIwJaA8AYHIDJobjgjkvrJwJaA8AYHIDJobjby449KwJaA8AYHIDJobj6bfonIwHQBjAYHIDMobjb0tc2JwHQBjAYHIDMobjjd1zoKwHQBjAYHIDMobjp477lLwIwBkAYHIDIobjukzfbLwJQBlwYHIDIobjvea33IoFwAwAYFgobj6736bP6HwAyQYHIDMobjxd7ujP6IQAyQYHIDMobjsp0zfP6IwAyQYHIDMobjmfodyPIFwAwAYFgobjp62ygAiP6BmAYHIDMobjni0aeAWP6BnAYHIDMobj2kbkuAaP+BnAYHIDMobjwf13cCuPuAvAYHIEcobjqg3m2CYPsALAYHIEcobjlu9n9AQPgBoAYHIDIobjh8y7tAwPgBoAYHIDIobjcnbhlBQPgBoAYHIDIobj6awooBwPgBoAYHIDIobjt4qfwCQPgBoAYHIDIobjaylrcCwPgBoAYHIDIobjsuqxmDAPwBowYHIDIobjwwh32BQP0AgAYHIDIobji8xkaGIPAAwAYFgobj5p7rpKoPAAwAYFgobjz1l82PIP2AeAYHIDMobju8d7zPIPAAwAYFgobj95a32
+d objdisot {"template":"bstru050","plain":false}
+d objc7noa {"template":"bstru051","plain":false}
+d objflhez {"template":"bstru051","plain":false}
+d objgsmln {"template":"bstru051","plain":false}
+d obj2lsjl {"template":"bstru051","plain":false}
+d objf4h5v {"template":"bstru051","plain":false}
+d objco1yn {"template":"bstru051","plain":false}
+d objlg5d6 {"template":"bstru037","plain":false}
+d objr6ztx {"template":"bstru037","plain":false}
+d objnhlim {"template":"bstru037","plain":false}
+d objburju {"template":"bstru037","plain":false}
+d objfwb7g {"template":"bstru037","plain":false}
+d objnhdvt {"template":"bstru037","plain":false}
+d objir2ug {"template":"bstru037","plain":false}
+d objq9978 {"template":"bstru037","plain":false}
+d objpsoqs {"template":"bstru037","plain":false}
+d objjcx9m {"texts":{"east":"HEN HOUSE","west":"FARM"},"plain":false}
+d objgjkvr {"template":"bstru038","plain":false}
+d objby449 {"template":"bstru038","plain":false}
+d obj6bfon {"template":"bstru038","plain":false}
+d objb0tc2 {"template":"bstru038","plain":false}
+d objjd1zo {"template":"bstru038","plain":false}
+d objp477l {"template":"bstru038","plain":false}
+d objukzfb {"template":"bstru038","plain":false}
+d objvea33 {"template":"bstru038","plain":false}
+d obj6736b {"texts":{"east":"PIG SHED","west":"FARM"},"plain":false}
+d objxd7uj {"template":"bstru039","plain":false}
+d objsp0zf {"template":"bstru039","plain":false}
+d objmfody {"template":"bstru039","plain":false}
+d objp62yg {"texts":{"east":"ROOT CELLAR","west":"FARM"},"plain":false}
+d objni0ae {"template":"bstru055","plain":false}
+d obj2kbku {"template":"bstru055","plain":false}
+d objwf13c {"template":"bstru055","plain":false}
+d objqg3m2 {"template":"bstru055","plain":false}
+d objlu9n9 {"template":"bstru055","plain":false}
+d objh8y7t {"template":"bstru055","plain":false}
+d objcnbhl {"template":"bstru055","plain":false}
+d obj6awoo {"template":"bstru055","plain":false}
+d objt4qfw {"template":"bstru055","plain":false}
+d objaylrc {"template":"bstru055","plain":false}
+d objsuqxm {"template":"bstru055","plain":false}
+d objwwh32 {"template":"bstru055","plain":false}
+d obji8xka {"template":"bstru055","plain":false}
+d obj5p7rp {"texts":{"east":"BANDIT LODGE","west":"RUINS"},"plain":false}
+d objz1l82 {"texts":{"east":"BANDIT LOOKOUT","west":"RUINS"},"plain":false}
+d obju8d7z {"template":"bstru058","plain":false}
+d obj95a32 {"texts":{"east":"BANDIT BARN","west":"RUINS"},"plain":false}
 tile 25
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 1 3
+o LaAiAF0bAgMqEyAAKqAgFWBqAArnAgAaD2ACnkAgMKG2ACkkAgLeI2ACTkAgCiNCACqkAgBGHwAywYHIDMobjgzn2vBGIQAywYHIDMobj5ftglBGIwAywYHIDMobjh45dhAIJEBpAYHIDMobjcg72jA4JEBpAYHIDMobjlu4ggAgHwBqAYHIDMobju4ywcAtHwBqAYHIDMobjvjoutAMHuAfAYHIDMobjur3c9A0IQBrAYHIDMobjzcnv1AQIgBiAYHIDMobjwtkahAMHuBsAYHIDYobjcezj1HoHaBJAYHIDMobj9ptx6HoHLBtAYHIDMobjyrvvyHEHMBuAYHIDMobj11cycIMHMBvAYHIDMobjfh5bxJUIgBCwYHIDMobjjzjsdGwIoBPAYHIDMobj02hc7GkIoA6QYHIDMobjxf7dmG8IoA6wYHIDMobjc6hlpHwIwBPAYHIDMobji5ge0HkIwA6QYHIDMobjnn30yH8IwA6wYHIDMobjbuaemIoIIBPAYHIDMobjojm1vIcIIA6QYHIDMobjr2isbI0IIA6wYHIDMobjhovqkIYJYBAAYHIDMobjgl8j5IYJMBBAYHIDMobjwxuhrIYJkBBgYHIDMobjtwnb0GoH4BwAYHIDMobjsm5blHgIgAVAYHIDWobj8oh3dGmHeBGAYHIEIobjhuvp8HGHQA5AYHIEIobjhmy3kGmJiBGgYHIEIobjuwtj7HGJwA5AYHIEIobj2hahgHqHeBGAYHIEIobjf0qy5IKHQA5AYHIEIobjut5itHqJiBGgYHIEIobjinimtIKJwA5AYHIEIobjikx2yItHeBGAYHIEIobjur489JNHQA5AYHIEIobj9xidsItJiBGgYHIEIobjn14qtJNJwA5AYHIEIobjvpvqbFsJoBxAYHIEIobjynvczFoFwAwAYFgobj775r1NAI4AsAYHIDMobjwr9akNAJcAsAYHIDMobjblgrcOYJYAhAYHIDMobj0ryntOYJOAiAYHIDMobjs24xuOYJiAiAYHIDMobjzzoz7PEI4ArwYHIDMobj0g05nM+J0A+QYHIDMobj3ysipOAIfAqAYHIDMobjo057vOcHoAfAYHIDMobjk67ukOcHaAjAYHIDMobjuuijoN4HgByAYHIEMobj0yy8cOMHgAeAYHIFMobjcbxz8NwHkAvAYHIFMobj13q0jOQHsAWAYHIGMobjj0wsbNwHsBDAYHIGMobjgnak7PoKYBzAYHIDIobjoobbjNIFwAwAYFgobjprqgsAwP2AgAYHIDMobj68p73AQP2B0AYHIDMobjptg82A8P1A+AYHIEAobjeu4zdAsP0BnAYHIEAobjpo6c4FIPAAwAYFgobjdrs26LIPAAwAYFgobjvc0cyMYPyA+AYHIEAobjobth1
+d objgzn2v {"template":"bstru039","plain":false}
+d obj5ftgl {"template":"bstru039","plain":false}
+d objh45dh {"template":"bstru039","plain":false}
+d objcg72j {"template":"bstru039","plain":false}
+d objlu4gg {"template":"bstru039","plain":false}
+d obju4ywc {"template":"bstru039","plain":false}
+d objvjout {"template":"bstru039","plain":false}
+d objur3c9 {"template":"bstru039","plain":false}
+d objzcnv1 {"template":"bstru039","plain":false}
+d objwtkah {"template":"bstru039","plain":false}
+d objcezj1 {"template":"bstru039","plain":false}
+d obj9ptx6 {"template":"bstru040","plain":false}
+d objyrvvy {"template":"bstru040","plain":false}
+d obj11cyc {"template":"bstru040","plain":false}
+d objfh5bx {"template":"bstru040","plain":false}
+d objjzjsd {"template":"bstru040","plain":false}
+d obj02hc7 {"template":"bstru040","plain":false}
+d objxf7dm {"template":"bstru040","plain":false}
+d objc6hlp {"template":"bstru040","plain":false}
+d obji5ge0 {"template":"bstru040","plain":false}
+d objnn30y {"template":"bstru040","plain":false}
+d objbuaem {"template":"bstru040","plain":false}
+d objojm1v {"template":"bstru040","plain":false}
+d objr2isb {"template":"bstru040","plain":false}
+d objhovqk {"template":"bstru040","plain":false}
+d objgl8j5 {"template":"bstru040","plain":false}
+d objwxuhr {"template":"bstru040","plain":false}
+d objtwnb0 {"template":"bstru040","plain":false}
+d objsm5bl {"template":"bstru040","plain":false}
+d obj8oh3d {"template":"bstru040","plain":false}
+d objhuvp8 {"template":"bstru040","plain":false}
+d objhmy3k {"template":"bstru040","plain":false}
+d objuwtj7 {"template":"bstru040","plain":false}
+d obj2hahg {"template":"bstru040","plain":false}
+d objf0qy5 {"template":"bstru040","plain":false}
+d objut5it {"template":"bstru040","plain":false}
+d objinimt {"template":"bstru040","plain":false}
+d objikx2y {"template":"bstru040","plain":false}
+d objur489 {"template":"bstru040","plain":false}
+d obj9xids {"template":"bstru040","plain":false}
+d objn14qt {"template":"bstru040","plain":false}
+d objvpvqb {"template":"bstru040","plain":false}
+d objynvcz {"template":"bstru040","plain":false}
+d obj775r1 {"texts":{"east":"ROADSIDE INN","west":"ROADSIDE"},"plain":false}
+d objwr9ak {"template":"bstru041","plain":false}
+d objblgrc {"template":"bstru041","plain":false}
+d obj0rynt {"template":"bstru041","plain":false}
+d objs24xu {"template":"bstru041","plain":false}
+d objzzoz7 {"template":"bstru041","plain":false}
+d obj0g05n {"template":"bstru041","plain":false}
+d obj3ysip {"template":"bstru041","plain":false}
+d objo057v {"template":"bstru041","plain":false}
+d objk67uk {"template":"bstru041","plain":false}
+d objuuijo {"template":"bstru041","plain":false}
+d obj0yy8c {"template":"bstru041","plain":false}
+d objcbxz8 {"template":"bstru041","plain":false}
+d obj13q0j {"template":"bstru041","plain":false}
+d objj0wsb {"template":"bstru041","plain":false}
+d objgnak7 {"template":"bstru041","plain":false}
+d objoobbj {"template":"bstru041","plain":false}
+d objprqgs {"texts":{"east":"GUARD TOWER","west":"ROADSIDE"},"plain":false}
+d obj68p73 {"template":"bstru058","plain":false}
+d objptg82 {"template":"bstru058","plain":false}
+d objeu4zd {"template":"bstru058","plain":false}
+d objpo6c4 {"template":"bstru058","plain":false}
+d objdrs26 {"texts":{"east":"BURNED COTTAGE","west":"RUINS"},"plain":false}
+d objvc0cy {"texts":{"east":"BURNED TOWN HOUSE","west":"RUINS"},"plain":false}
+d objobth1 {"template":"bfur0052","plain":false}
 tile 26
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 2 3
+o N2AaAAZpAgACOWACOmAgAIPAAwAYFgobjpnz88
+d objpnz88 {"texts":{"east":"BURNED FARMHOUSE","west":"RUINS"},"plain":false}
 tile 27
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 3 3
+o AyA2AFVaAgJGL6AAEmAgJeMyACGiAgPONGACvkAgC6OyAC6jAgPGP6ACvjAg
 tile 28
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 4 3
+o H2B2ADskAgMuDmADWmAgBCKWADVkAgH2AeAC5kAgHOFWAAwiAgAmGqACYiAgDWIOACoiAgCaN2ACRjAgN+NiACSjAgEaP6ACHjAg
 tile 29
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 5 3
+o BKJ+AFzbAgFqIiAA7lAgCOOWADvmAgH+CeAC9jAgJSFqAEgkAgKmFWACxjAg
 tile 30
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 6 3
+o IqAeAFxZAgD6GSAA6mAgNSCyAAGpAgJiJqACrlAg
 tile 31
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 7 3
+o DWAyAAaoAgCGBSAD2nAgPWO2AA6pAgHSCKACcmAgNCCaAAnmAgOWE+ACcjAgPyEaACEjAgOiJuACRkAgKeMuAC3jAgBKNCAAJjAgOyPqACxlAg
 tile 32
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 0 4
+o ACJmADElAgD+AOAC8lAgBuKOACXiAgAMAMByAYHIDMobjij6szAMAWA6gYHIDMobj1608gAkAkB1wYHIDMobj1xk82AAAUA2AYHIDaobjv4ahsCUAUB2QYHID0objf22jiCEAAAjAYHID0objyuvc4CqAgAvAYHIEcobjy4sn1AwEgBoAYHIDIobjuvd01BQEgBoAYHIDIobjbqcy2BwEgBoAYHIDIobjlz683CQEgBoAYHIDIobj8z4sbCwEgBoAYHIDIobjpq5dzDAAQBowYHIDIobjckgq7DAAwBowYHIDIobj9il60DABQBowYHIDIobjvvu6sDABwBowYHIDIobj2tq0gDACQBowYHIDIobjle663DACwBowYHIDIobjrk09lDADQBowYHIDIobjri2q1DADwBowYHIDIobjlb1omDAEQBowYHIDIobjl0e7rAwE0B3AYHIDIobjzpgubA4FYB49YHIDIobj00catAkEQALAYHIDIobjy7osgCkBoB5wYHIDIobj8x5vvCkCYB5wYHIDIobj4c5yvCUBoB2AYHIDIobj16mw5CUCYB2AYHIDIobj5ugc2AACQB6AYHIDIobjzugloAUCQB7AYHIDIobjq6h6cAACkB7AYHIDIobjdf41jAAB8B7AYHIDIobjbrz12AkCwB8AYHIDIobjaflghBQDoB9AYHIDIobjazxr1BoDoB9AYHIDIobjwj4a4BABQB1AYHIDIobjadg79BgBQBDAYHIDIobjm6cjlB4A4AvAYHIDIobjc6n65GsAYByAYHIDMobjtgqppGsAiA6gYHIDMobj3r22dF+ASB+AYHIDMobj4ill2F+AyA+QYHIDMobjp1cd0HCAGBmAYHIDMobjze9sxG2AGBnAYHIDMobjb1lrsG6AKBnAYHIDMobj2ltn9HEAwB1wYHIDMobj4waedGgAgA2AYHIDaobjngxw6K8AsB2QYHID0obj8714pKsAYAjAYHID0obj6tj78LSA4AvAYHIEcobjd5qhjLWAGAvAYHIEcobjlcjizLAAEALAYHIEcobjjg5b2PQAIB/AYHIDMobjs7730PgCoAJAYHIDMobj8ukasPgAMB2AYHIEAobjxc6mjP0AMB2AYHIEAobj09x8jPIAABjAYHIEAobj47eegPQDsB4AYHIDIobjb378wPcDgCAAYHIDIobjprmupPwEYB7AYHIDIobjgri4pAIKCCBAYHIDMobjuufaoAAIwAwAYFgobjcjiitDeJyCCAYHIDMobj0cr2wDeJyCCAYHIDaobj25ee7DeJ3CCAYHIDMobj3bkueDeJ3CCAYHIDaobj1pm09DwJyCCAYHIDMobjlv8rmDwJyCCAYHIDaobjknli5DwJ3CCAYHIDMobjp56m2DwJ3CCAYHIDaobjlbnh8EGJyCCAYHIDMobjq59csEGJyCCAYHIDaobj4wzv4EGJ3CCAYHIDMobjbm7toEGJ3CCAYHIDaobj40g8uEYJyCCAYHIDMobj6xt3gEYJyCCAYHIDaobjo5hyoEYJ3CCAYHIDMobj81fn0EYJ3CCAYHIDaobj4eu2oEkJyCCAYHIDMobjqy8jxEIKoCDAYHIDIobjrf5puDkKoCEAYHIDIobj335bcEkKkCFAYHIDIobj6ygeoDoIwAwAYFgobjs0yz7IgKBCGAYHIDUobj9hhv6I/KgCGwYHIDUobju4p6sIBKgCGQYHIDUobj960grI4K4CHAYHIDUobjr13vaIIK4CHAYHIDUobj65hp3IgKgA2AYHIDeobjy2yk3HwK4CIAYHIDIobjco2ukJQK4CJAYHIDIobjxtze1H0J8CKAYHIDIobji428yJMJ8CLAYHIDIobjfp9ioIgJoCIAYHIDIobjnurq5IIIwAwAYFgobj5zl84McKQAIAYHIDIobjlw1prOkKQAIgYHIDIobj9tihsMwKSCMAYHIDIobj9vhg5OUJuCNAYHIDIobjmmyndMoIwAwAYFgobj2hk2i
+d objij6sz {"template":"bstru055","plain":false}
+d obj1608g {"template":"bstru055","plain":false}
+d obj1xk82 {"template":"bstru055","plain":false}
+d objv4ahs {"template":"bstru055","plain":false}
+d objf22ji {"template":"bstru055","plain":false}
+d objyuvc4 {"template":"bstru055","plain":false}
+d objy4sn1 {"template":"bstru055","plain":false}
+d objuvd01 {"template":"bstru055","plain":false}
+d objbqcy2 {"template":"bstru055","plain":false}
+d objlz683 {"template":"bstru055","plain":false}
+d obj8z4sb {"template":"bstru055","plain":false}
+d objpq5dz {"template":"bstru055","plain":false}
+d objckgq7 {"template":"bstru055","plain":false}
+d obj9il60 {"template":"bstru055","plain":false}
+d objvvu6s {"template":"bstru055","plain":false}
+d obj2tq0g {"template":"bstru055","plain":false}
+d objle663 {"template":"bstru055","plain":false}
+d objrk09l {"template":"bstru055","plain":false}
+d objri2q1 {"template":"bstru055","plain":false}
+d objlb1om {"template":"bstru055","plain":false}
+d objl0e7r {"template":"bstru055","plain":false}
+d objzpgub {"template":"bstru055","plain":false}
+d obj00cat {"template":"bstru055","plain":false}
+d objy7osg {"template":"bstru055","plain":false}
+d obj8x5vv {"template":"bstru055","plain":false}
+d obj4c5yv {"template":"bstru055","plain":false}
+d obj16mw5 {"template":"bstru055","plain":false}
+d obj5ugc2 {"template":"bstru055","plain":false}
+d objzuglo {"template":"bstru055","plain":false}
+d objq6h6c {"template":"bstru055","plain":false}
+d objdf41j {"template":"bstru055","plain":false}
+d objbrz12 {"template":"bstru055","plain":false}
+d objaflgh {"template":"bstru055","plain":false}
+d objazxr1 {"template":"bstru055","plain":false}
+d objwj4a4 {"template":"bstru055","plain":false}
+d objadg79 {"template":"bstru055","plain":false}
+d objm6cjl {"template":"bstru055","plain":false}
+d objc6n65 {"template":"bstru055","plain":false}
+d objtgqpp {"template":"bstru056","plain":false}
+d obj3r22d {"template":"bstru056","plain":false}
+d obj4ill2 {"template":"bstru056","plain":false}
+d objp1cd0 {"template":"bstru056","plain":false}
+d objze9sx {"template":"bstru056","plain":false}
+d objb1lrs {"template":"bstru056","plain":false}
+d obj2ltn9 {"template":"bstru056","plain":false}
+d obj4waed {"template":"bstru056","plain":false}
+d objngxw6 {"template":"bstru056","plain":false}
+d obj8714p {"template":"bstru057","plain":false}
+d obj6tj78 {"template":"bstru057","plain":false}
+d objd5qhj {"template":"bstru057","plain":false}
+d objlcjiz {"template":"bstru057","plain":false}
+d objjg5b2 {"template":"bstru057","plain":false}
+d objs7730 {"template":"bstru058","plain":false}
+d obj8ukas {"template":"bstru058","plain":false}
+d objxc6mj {"template":"bstru058","plain":false}
+d obj09x8j {"template":"bstru058","plain":false}
+d obj47eeg {"template":"bstru058","plain":false}
+d objb378w {"template":"bstru058","plain":false}
+d objprmup {"template":"bstru058","plain":false}
+d objgri4p {"template":"bstru058","plain":false}
+d objuufao {"template":"bstru068","plain":false}
+d objcjiit {"texts":{"east":"OUTHOUSE","west":"SMALL STRUCTURES"},"plain":false}
+d obj0cr2w {"template":"bstru069","plain":false}
+d obj25ee7 {"template":"bstru069","plain":false}
+d obj3bkue {"template":"bstru069","plain":false}
+d obj1pm09 {"template":"bstru069","plain":false}
+d objlv8rm {"template":"bstru069","plain":false}
+d objknli5 {"template":"bstru069","plain":false}
+d objp56m2 {"template":"bstru069","plain":false}
+d objlbnh8 {"template":"bstru069","plain":false}
+d objq59cs {"template":"bstru069","plain":false}
+d obj4wzv4 {"template":"bstru069","plain":false}
+d objbm7to {"template":"bstru069","plain":false}
+d obj40g8u {"template":"bstru069","plain":false}
+d obj6xt3g {"template":"bstru069","plain":false}
+d objo5hyo {"template":"bstru069","plain":false}
+d obj81fn0 {"template":"bstru069","plain":false}
+d obj4eu2o {"template":"bstru069","plain":false}
+d objqy8jx {"template":"bstru069","plain":false}
+d objrf5pu {"template":"bstru069","plain":false}
+d obj335bc {"template":"bstru069","plain":false}
+d obj6ygeo {"template":"bstru069","plain":false}
+d objs0yz7 {"texts":{"east":"WOODSHED","west":"SMALL STRUCTURES"},"plain":false}
+d obj9hhv6 {"template":"bstru070","plain":false}
+d obju4p6s {"template":"bstru070","plain":false}
+d obj960gr {"template":"bstru070","plain":false}
+d objr13va {"template":"bstru070","plain":false}
+d obj65hp3 {"template":"bstru070","plain":false}
+d objy2yk3 {"template":"bstru070","plain":false}
+d objco2uk {"template":"bstru070","plain":false}
+d objxtze1 {"template":"bstru070","plain":false}
+d obji428y {"template":"bstru070","plain":false}
+d objfp9io {"template":"bstru070","plain":false}
+d objnurq5 {"template":"bstru070","plain":false}
+d obj5zl84 {"texts":{"east":"GAZEBO","west":"SMALL STRUCTURES"},"plain":false}
+d objlw1pr {"template":"bstru071","plain":false}
+d obj9tihs {"template":"bstru071","plain":false}
+d obj9vhg5 {"template":"bstru071","plain":false}
+d objmmynd {"template":"bstru071","plain":false}
+d obj2hk2i {"texts":{"east":"STONE GATE ARCH","west":"SMALL STRUCTURES"},"plain":false}
 tile 33
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 1 4
+o DCI2AADkAgFuNKACemAgIeP6AAFlAgAYCIBAAYHIDMobj6tigxAIB+AiAYHIDMobjomh2nAICSAiAYHIDMobjmdpv5AYB+AiAYHIDMobjlsbr7AYCSAiAYHIDMobjrxjplAoB+AiAYHIDMobjjui7zAoCSAiAYHIDMobjybe6rAgBYByAYHIDMobje6881A4C4B9AYHIDMobj0txagA4CcB9AYHIDMobj3keamBGAgB1wYHIDMobje90lsBGBgBDwYHIDMobjzop7lAYCIA2AYHID2obj4kojaAIAMB2AYHIEAobjbu54uAcAMB2AYHIEAobji5nw8AwAMCOAYHIEAobjy2vgsAwDsB4AYHIDIobjfa96zBkDIB3AYHIDIobj35huxAAEYB6AYHIDIobj2bjmuAQEYB7AYHIDIobjju5ovCIKAA2AYHIDaobjuqajiC4KAA2AYHIDaobjlb7sxCIIwAwAYFgobj4num1GoIwAwAYFgobja5faxLAIwAwAYFgobjkdm96OgIwAwAYFgobjlha5gG4AICPAYHIDIobjuqo4dGYA0CQEYHIDIobj6l7kxGABgCRAYHIDIobjkj4coG8BoCSAYHIDIobjyz2f2G4AoCTAYHIDIobjspg65GcBsCUAYHIDIobj700e6F8AUCVAYHIDIobjcx9znHIBICWAYHIDIobjoqhisGgBYCXAYHIDIobjt3iamGEAMCXAYHIDIobjp0hdmFqAwA+QYHIDIobjg1xd6LwBkCQGYHIDIobjmhnvbMIB8CRAYHIDIobjozvykLYA4CSAYHIDIobjnsau6LQCECUAYHIDIobjhyndpLYBwCVAYHIDIobjnzo83MIAICWAYHIDIobj7kdctMABQCXAYHIDIobjb2wenLgAAA3AYHIEAobjr6ho1MAAACYAYHIEAobjb557e
+d obj6tigx {"template":"bstru058","plain":false}
+d objomh2n {"template":"bstru058","plain":false}
+d objmdpv5 {"template":"bstru058","plain":false}
+d objlsbr7 {"template":"bstru058","plain":false}
+d objrxjpl {"template":"bstru058","plain":false}
+d objjui7z {"template":"bstru058","plain":false}
+d objybe6r {"template":"bstru058","plain":false}
+d obje6881 {"template":"bstru058","plain":false}
+d obj0txag {"template":"bstru058","plain":false}
+d obj3keam {"template":"bstru058","plain":false}
+d obje90ls {"template":"bstru058","plain":false}
+d objzop7l {"template":"bstru058","plain":false}
+d obj4koja {"template":"bstru058","plain":false}
+d objbu54u {"template":"bstru058","plain":false}
+d obji5nw8 {"template":"bstru058","plain":false}
+d objy2vgs {"template":"bstru058","plain":false}
+d objfa96z {"template":"bstru058","plain":false}
+d obj35hux {"template":"bstru058","plain":false}
+d obj2bjmu {"template":"bstru058","plain":false}
+d objju5ov {"template":"bstru058","plain":false}
+d objuqaji {"template":"bstru072","plain":false}
+d objlb7sx {"template":"bstru072","plain":false}
+d obj4num1 {"texts":{"east":"TIMBER GATE ARCH","west":"SMALL STRUCTURES"},"plain":false}
+d obja5fax {"texts":{"east":"PALISADE, 32 FT","west":"WALL KITS"},"plain":false}
+d objkdm96 {"texts":{"east":"PALISADE, 16 FT","west":"WALL KITS"},"plain":false}
+d objlha5g {"texts":{"east":"PALISADE CORNER","west":"WALL KITS"},"plain":false}
+d objuqo4d {"template":"bfur0051","plain":false}
+d obj6l7kx {"template":"bfur0051","plain":false}
+d objkj4co {"template":"bfur0051","plain":false}
+d objyz2f2 {"template":"bfur0051","plain":false}
+d objspg65 {"template":"bfur0051","plain":false}
+d obj700e6 {"template":"bfur0051","plain":false}
+d objcx9zn {"template":"bfur0051","plain":false}
+d objoqhis {"template":"bfur0051","plain":false}
+d objt3iam {"template":"bfur0051","plain":false}
+d objp0hdm {"template":"bfur0051","plain":false}
+d objg1xd6 {"template":"bfur0051","plain":false}
+d objmhnvb {"template":"bfur0052","plain":false}
+d objozvyk {"template":"bfur0052","plain":false}
+d objnsau6 {"template":"bfur0052","plain":false}
+d objhyndp {"template":"bfur0052","plain":false}
+d objnzo83 {"template":"bfur0052","plain":false}
+d obj7kdct {"template":"bfur0052","plain":false}
+d objb2wen {"template":"bfur0052","plain":false}
+d objr6ho1 {"template":"bfur0052","plain":false}
+d objb557e {"template":"bfur0052","plain":false}
 tile 34
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 2 4
+o AiByAANoAgPmFWACIiAgFSOGACNlAgCAIwAwAYFgobjol9n8BoAkCQDYHIDIobj5ggq9CEBYCQ4YHIDIobjpobomBIBgCRAYHIDIobjohi0kCIAMCSAYHIDIobjp4bytBUB4CTAYHIDIobj45kj1BAAQCVAYHIDIobjp3015BwBMCWAYHIDIobjm6j32BcBACXAYHIDIobjrvi0fBEBYCXAYHIDIobj1ga8oBIAwCPAYHIDIobjhkkk6
+d objol9n8 {"texts":{"east":"PALISADE TEE","west":"WALL KITS"},"plain":false}
+d obj5ggq9 {"template":"bfur0053","plain":false}
+d objpobom {"template":"bfur0053","plain":false}
+d objohi0k {"template":"bfur0053","plain":false}
+d objp4byt {"template":"bfur0053","plain":false}
+d obj45kj1 {"template":"bfur0053","plain":false}
+d objp3015 {"template":"bfur0053","plain":false}
+d objm6j32 {"template":"bfur0053","plain":false}
+d objrvi0f {"template":"bfur0053","plain":false}
+d obj1ga8o {"template":"bfur0053","plain":false}
+d objhkkk6 {"template":"bfur0053","plain":false}
 tile 35
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 3 4
+o HCFqAFBZAgKSCOAFpYAgAGCCAABjAgJaKWAAHpAgH2BWAAMmAgICDGACHmAgO2F+ACIiAgCqGmACikAgNiLaACPkAgOCMiACylAg
 tile 36
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 4 4
+o FCAGACDkAgA2CmACKlAgDeD6ACdlAgOSDCAC1mAgM6K+AC7mAgMWMCACOjAgOGMaACflAg
 tile 37
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 5 4
+o ImAuADakAgLyAmADvlAgMuBeAAbpAgF6IGAAfjAgM+AGAAJnAgImGaACKmAgLGIqACkmAgMSL2AAcqAgEmMiACjlAgKSMqAAhlAgBWO6ACIiAg
 tile 38
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 6 4
+o KiHGAABlAg
 tile 39
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 7 4
+o PiIWAD8nAgIqBeAA+iAgOyBWACElAgJyEeAEanAgK2HyACFlAgOSIaACgjAgPeNeAAMnAg
 tile 40
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 0 5
+o AuCSAADmAgIuP2AAipAgEACsCZAcHID4obj7viz4DgDAAHAYHIEsobjyngfnEoC0ArAYHIEsobjm8ny0EADAA2AYHIEmobjpqr6fDoCAAwAYFgobj4ngbsIICAAwAYFgobjosnbeM0DcB+AYHIDYobjiy1b0NMDUCaAYHIDYobjoav8fNQDoCbAYHIDYobjcw3ztNeD+Cc4YHIDYobjz39bqMgEACdAYHIDYobjr7brsNmC6CeAYHIDYobjpsyesMEDwCfQYHIDCobjx57goMoCAAwAYFgobjbpets
+d obj7viz4 {"template":"bstru087","plain":false}
+d objyngfn {"template":"bstru087","plain":false}
+d objm8ny0 {"template":"bstru087","plain":false}
+d objpqr6f {"template":"bstru087","plain":false}
+d obj4ngbs {"texts":{"east":"KEEP GATEHOUSE","west":"WALL KITS"},"plain":false}
+d objosnbe {"texts":{"east":"KEEP WALL ARCH","west":"WALL KITS"},"plain":false}
+d objiy1b0 {"template":"bstru089","plain":false}
+d objoav8f {"template":"bstru089","plain":false}
+d objcw3zt {"template":"bstru089","plain":false}
+d objz39bq {"template":"bstru089","plain":false}
+d objr7brs {"template":"bstru089","plain":false}
+d objpsyes {"template":"bstru089","plain":false}
+d objx57go {"template":"bstru089","plain":false}
+d objbpets {"texts":{"east":"REED HUT ON STILTS","west":"LAKE SHORE"},"plain":false}
 tile 41
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 1 5
+o IODCADVlAgG+IuACxiAgBICAAwAYFgobjaakoiFoCAAwAYFgobjo0uy2JoCAAwAYFgobjnc126BKDYB+QYHIDIobj40017B2DYB2wYHIDIobj6ox7bBgDCCgAYHIDIobjyf5qgBqDGCPAYHIDIobjwc7smBKDsCaAYHIDIobjlau6tB4DyChAYHIDIobjfl0e9FQDQB+AYHIDIobjq7u68FwDQB+AYHIDIobjxgv32FODwCgQYHIDIobjgrudoFYD6CPAYHIDIobjxcuasFyEQCaAYHIDIobjqxe00FyDwCiAYHIDIobj83hoyFOESCjAYHIDIobjggxahFIEyCdAYHIDIobj2xh2uFIEmCdAYHIDIobj9l27mF2EwCkAYHIDIobj0feh2FMCgCcAYHIDIobjhzee8F0CgCcAYHIDIobj0y66gFgCUClgYHIDIobjkgzw2F2C2CmAYHIDIobj7ycvwNADsAoAYHIDIobj1924mMsDOCnAYHIDIobj06dwqNUDOCnAYHIDIobjy2infMgDoCoAYHIDIobj5un0aNgDoCoAYHIDIobj9r25wNoDUCpAYHIDIobjfrk69MYDUCqAYHIDIobj2maxnMUF4B+AYHIDIobjrmatiMUFIB+AYHIDIobj9q3quMUEoCrAYHIDIobjpv2cfMUEIB+AYHIDIobjlu7fiMODoCsQYHIDIobjparcoNQEgCtAYHIDIobjard6wNyGACuwYHIDIobj2k8lqNuE4ArwYHIDIobjx6ae9NxEQBDwYHIDIobja9vn5P0D0BDwYHIDIobjsrp7wP4EMAvAYHIEIobjx6ftnP4ECAvAYHIEIobjjcw2sPwDYCoAYHIEIobjct30fJwDABoAYHIDIobj7kdmdKQDABoAYHIDIobjx677tKwDABoAYHIDIobj8qkb3LQDABoAYHIDIobjmysp6LwDABoAYHIDIobj059x8MQDABoAYHIDIobjq2j10MwDABoAYHIDIobjthadzNQDABoAYHIDIobjgo4qeNwDABoAYHIDIobj0o0f8OQDABoAYHIDIobjuprdfOwDABoAYHIDIobjhls0jPQDABoAYHIDIobj89mkbPwDABoAYHIDIobj76gopJwJABoAYHIDIobjnu2llKQJABoAYHIDIobja68soKwJABoAYHIDIobjjaq10LQJABoAYHIDIobjyl3woLwJABoAYHIDIobjhx457MQJABoAYHIDIobj35gjqNwJABoAYHIDIobjouuptOQJABoAYHIDIobjx48ozOwJABoAYHIDIobj53xmmPQJABoAYHIDIobjzahnnPwJABoAYHIDIobjnglomJgDQBoQYHIDIobj65en0JgDwBoQYHIDIobjcsf4xJgEQBoQYHIDIobj4hcuwJgEwBoQYHIDIobj6wuxcJgFQBoQYHIDIobjs09cvJgFwBoQYHIDIobjydsc1JgGQBoQYHIDIobjw07szJgGwBoQYHIDIobjzgpk4JgHQBoQYHIDIobj19i3uJgHwBoQYHIDIobj48qrjJgIQBoQYHIDIobje8fvyJgIwBoQYHIDIobjnj77gMUJMCnAYHIDIobj2lj7rNsJMCnAYHIDIobjtqvt3MAJQCvAYHIDIobjmdcvzOAJQCvAYHIDIobja8lkhLoJgCwAYHIDIobj8v32lOYJgCxAYHIDIobjxx73vLIJYCyAYHIDIobjf2jv5NAKACzAYHIDIobjluqomMYIwALAYHIDIobjd1aecNoIwALAYHIDIobjniy7jMcG0C0wYHIDIobjemig1NkG0C0QYHIDIobj9r5flKADwC1wYHIDIobjyo0zdKAEoC1wYHIDIobjpnkg7KAFgC1wYHIDIobja2l7bKAGYC1wYHIDIobjqefljPwGIC2AYHIDIobjcbvl7PwHQC2AYHIDIobj63xmeNAHoC3AYHIDIobjyf9izMgHoCoAYHIDIobjmewa3NgHoCoAYHIDIobjn2c0xNAIIB8AYHIDIobjs6ybkKwH4BcAYHIDIobjx307lLQH4BcAYHIDIobj73fpcLwH4C4AYHIDIobj72sjtKgIgArAYHIDIobjzuo0lLIIgBDAYHIDIobjhruhcO4IQB9AYHIDIobjrhkefPQIQB9AYHIDIobj20kd0OYGoC5AYHIDIobj8859vLoGoCvAYHIDIobjrglsyOgG4CpAYHIDIobjjus88L4FACnAYHIDIobjurzy6OIFACnAYHIDIobj3ii2rLQEICsAYHIDIobjrb9tkLQEwCuAYHIDIobjbk69iLIDYAeAYHIDIobjvxsczKYDYAgAYHIDIobj6ee7p
+d objaakoi {"texts":{"east":"SHELL HUT","west":"LAKE SHORE"},"plain":false}
+d objo0uy2 {"texts":{"east":"LONG REED HUT","west":"LAKE SHORE"},"plain":false}
+d objnc126 {"texts":{"east":"ORC WAR CAMP","west":"SAVAGE"},"plain":false}
+d obj40017 {"template":"bfur0054","plain":false}
+d obj6ox7b {"template":"bfur0054","plain":false}
+d objyf5qg {"template":"bfur0054","plain":false}
+d objwc7sm {"template":"bfur0054","plain":false}
+d objlau6t {"template":"bfur0054","plain":false}
+d objfl0e9 {"template":"bfur0054","plain":false}
+d objq7u68 {"template":"bfur0055","plain":false}
+d objxgv32 {"template":"bfur0055","plain":false}
+d objgrudo {"template":"bfur0055","plain":false}
+d objxcuas {"template":"bfur0055","plain":false}
+d objqxe00 {"template":"bfur0055","plain":false}
+d obj83hoy {"template":"bfur0055","plain":false}
+d objggxah {"template":"bfur0055","plain":false}
+d obj2xh2u {"template":"bfur0055","plain":false}
+d obj9l27m {"template":"bfur0055","plain":false}
+d obj0feh2 {"template":"bfur0055","plain":false}
+d objhzee8 {"template":"bfur0055","plain":false}
+d obj0y66g {"template":"bfur0055","plain":false}
+d objkgzw2 {"template":"bfur0055","plain":false}
+d obj7ycvw {"template":"bfur0055","plain":false}
+d obj1924m {"template":"bfur0058","plain":false}
+d obj06dwq {"template":"bfur0058","plain":false}
+d objy2inf {"template":"bfur0058","plain":false}
+d obj5un0a {"template":"bfur0058","plain":false}
+d obj9r25w {"template":"bfur0058","plain":false}
+d objfrk69 {"template":"bfur0058","plain":false}
+d obj2maxn {"template":"bfur0058","plain":false}
+d objrmati {"template":"bfur0058","plain":false}
+d obj9q3qu {"template":"bfur0058","plain":false}
+d objpv2cf {"template":"bfur0058","plain":false}
+d objlu7fi {"template":"bfur0058","plain":false}
+d objparco {"template":"bfur0058","plain":false}
+d objard6w {"template":"bfur0058","plain":false}
+d obj2k8lq {"template":"bfur0058","plain":false}
+d objx6ae9 {"template":"bfur0058","plain":false}
+d obja9vn5 {"template":"bfur0058","plain":false}
+d objsrp7w {"template":"bfur0058","plain":false}
+d objx6ftn {"template":"bfur0058","plain":false}
+d objjcw2s {"template":"bfur0058","plain":false}
+d objct30f {"template":"bfur0058","plain":false}
+d obj7kdmd {"template":"bfur0058","plain":false}
+d objx677t {"template":"bfur0058","plain":false}
+d obj8qkb3 {"template":"bfur0058","plain":false}
+d objmysp6 {"template":"bfur0058","plain":false}
+d obj059x8 {"template":"bfur0058","plain":false}
+d objq2j10 {"template":"bfur0058","plain":false}
+d objthadz {"template":"bfur0058","plain":false}
+d objgo4qe {"template":"bfur0058","plain":false}
+d obj0o0f8 {"template":"bfur0058","plain":false}
+d objuprdf {"template":"bfur0058","plain":false}
+d objhls0j {"template":"bfur0058","plain":false}
+d obj89mkb {"template":"bfur0058","plain":false}
+d obj76gop {"template":"bfur0058","plain":false}
+d objnu2ll {"template":"bfur0058","plain":false}
+d obja68so {"template":"bfur0058","plain":false}
+d objjaq10 {"template":"bfur0058","plain":false}
+d objyl3wo {"template":"bfur0058","plain":false}
+d objhx457 {"template":"bfur0058","plain":false}
+d obj35gjq {"template":"bfur0058","plain":false}
+d objouupt {"template":"bfur0058","plain":false}
+d objx48oz {"template":"bfur0058","plain":false}
+d obj53xmm {"template":"bfur0058","plain":false}
+d objzahnn {"template":"bfur0058","plain":false}
+d objnglom {"template":"bfur0058","plain":false}
+d obj65en0 {"template":"bfur0058","plain":false}
+d objcsf4x {"template":"bfur0058","plain":false}
+d obj4hcuw {"template":"bfur0058","plain":false}
+d obj6wuxc {"template":"bfur0058","plain":false}
+d objs09cv {"template":"bfur0058","plain":false}
+d objydsc1 {"template":"bfur0058","plain":false}
+d objw07sz {"template":"bfur0058","plain":false}
+d objzgpk4 {"template":"bfur0058","plain":false}
+d obj19i3u {"template":"bfur0058","plain":false}
+d obj48qrj {"template":"bfur0058","plain":false}
+d obje8fvy {"template":"bfur0058","plain":false}
+d objnj77g {"template":"bfur0058","plain":false}
+d obj2lj7r {"template":"bfur0058","plain":false}
+d objtqvt3 {"template":"bfur0058","plain":false}
+d objmdcvz {"template":"bfur0058","plain":false}
+d obja8lkh {"template":"bfur0058","plain":false}
+d obj8v32l {"template":"bfur0058","plain":false}
+d objxx73v {"template":"bfur0058","plain":false}
+d objf2jv5 {"template":"bfur0058","plain":false}
+d objluqom {"template":"bfur0058","plain":false}
+d objd1aec {"template":"bfur0058","plain":false}
+d objniy7j {"template":"bfur0058","plain":false}
+d objemig1 {"template":"bfur0058","plain":false}
+d obj9r5fl {"template":"bfur0058","plain":false}
+d objyo0zd {"template":"bfur0058","plain":false}
+d objpnkg7 {"template":"bfur0058","plain":false}
+d obja2l7b {"template":"bfur0058","plain":false}
+d objqeflj {"template":"bfur0058","plain":false}
+d objcbvl7 {"template":"bfur0058","plain":false}
+d obj63xme {"template":"bfur0058","plain":false}
+d objyf9iz {"template":"bfur0058","plain":false}
+d objmewa3 {"template":"bfur0058","plain":false}
+d objn2c0x {"template":"bfur0058","plain":false}
+d objs6ybk {"template":"bfur0058","plain":false}
+d objx307l {"template":"bfur0058","plain":false}
+d obj73fpc {"template":"bfur0058","plain":false}
+d obj72sjt {"template":"bfur0058","plain":false}
+d objzuo0l {"template":"bfur0058","plain":false}
+d objhruhc {"template":"bfur0058","plain":false}
+d objrhkef {"template":"bfur0058","plain":false}
+d obj20kd0 {"template":"bfur0058","plain":false}
+d obj8859v {"template":"bfur0058","plain":false}
+d objrglsy {"template":"bfur0058","plain":false}
+d objjus88 {"template":"bfur0058","plain":false}
+d objurzy6 {"template":"bfur0058","plain":false}
+d obj3ii2r {"template":"bfur0058","plain":false}
+d objrb9tk {"template":"bfur0058","plain":false}
+d objbk69i {"template":"bfur0058","plain":false}
+d objvxscz {"template":"bfur0058","plain":false}
+d obj6ee7p {"template":"bfur0058","plain":false}
 tile 42
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 2 5
+o JaAWAColAgOuHiACekAgJiIWAApmAgLaNmAAqoAgEICAAwAYFgobjd10miAQDABoAYHIDIobjlujv0AQJABoAYHIDIobjqzs5hAgDQBowYHIDIobj1j2qjAgDwBowYHIDIobjpmlhtAgEQBowYHIDIobj6b2xzAgEwBowYHIDIobjs4t5eAgFQBowYHIDIobjfs82iAgFwBowYHIDIobjndh96AgGQBowYHIDIobjhyvxfAgGwBowYHIDIobjo9y1tAgHQBowYHIDIobjhfd22AgHwBowYHIDIobjxt010AgIQBowYHIDIobjl6azbAgIwBowYHIDIobjzpnkfEgDUAoAYHIDIobjpoy61EMC2CnAYHIDIobjd7x4mE0C2CnAYHIDIobjws66nEADQCoAYHIDIobjrx9tlFADQCoAYHIDIobj05udfFIC8CpAYHIDIobj9efuaD4C8CqAYHIDIobjwjqctD0FgB+AYHIDIobj34km8D0EwB+AYHIDIobj4njskD0EQCrAYHIDIobjx34gkD0DwB+AYHIDIobjpleggDuDQCsQYHIDIobj4s5z4EwEICtAYHIDIobjikvecFSFoCuwYHIDIobjma5a2FOEgArwYHIDIobj2m5ctFRD4BDwYHIDIobj11a9n
+d objd10mi {"texts":{"east":"ORC GREAT HUT","west":"SAVAGE"},"plain":false}
+d objlujv0 {"template":"bfur0058","plain":false}
+d objqzs5h {"template":"bfur0058","plain":false}
+d obj1j2qj {"template":"bfur0058","plain":false}
+d objpmlht {"template":"bfur0058","plain":false}
+d obj6b2xz {"template":"bfur0058","plain":false}
+d objs4t5e {"template":"bfur0058","plain":false}
+d objfs82i {"template":"bfur0058","plain":false}
+d objndh96 {"template":"bfur0058","plain":false}
+d objhyvxf {"template":"bfur0058","plain":false}
+d objo9y1t {"template":"bfur0058","plain":false}
+d objhfd22 {"template":"bfur0058","plain":false}
+d objxt010 {"template":"bfur0058","plain":false}
+d objl6azb {"template":"bfur0058","plain":false}
+d objzpnkf {"template":"bfur0058","plain":false}
+d objpoy61 {"template":"bfur0056","plain":false}
+d objd7x4m {"template":"bfur0056","plain":false}
+d objws66n {"template":"bfur0056","plain":false}
+d objrx9tl {"template":"bfur0056","plain":false}
+d obj05udf {"template":"bfur0056","plain":false}
+d obj9efua {"template":"bfur0056","plain":false}
+d objwjqct {"template":"bfur0056","plain":false}
+d obj34km8 {"template":"bfur0056","plain":false}
+d obj4njsk {"template":"bfur0056","plain":false}
+d objx34gk {"template":"bfur0056","plain":false}
+d objplegg {"template":"bfur0056","plain":false}
+d obj4s5z4 {"template":"bfur0056","plain":false}
+d objikvec {"template":"bfur0056","plain":false}
+d objma5a2 {"template":"bfur0056","plain":false}
+d obj2m5ct {"template":"bfur0056","plain":false}
+d obj11a9n {"template":"bfur0056","plain":false}
 tile 43
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 3 5
+o LiE6ACNlAgGCImACMjAgFOJWACLkAgHWJCACFlAgOmMCAAvoAg
 tile 44
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 4 5
+o L6NOAFlbAgHmCqAAhqAgJaLKACblAgPCOeAA8lAg
 tile 45
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 5 5
+o HaLiAAWmAgK2GSAAtmAgESHGACykAgPOH+ACwkAgMCIeAAknAgHWNeACmlAg
 tile 46
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 6 5
+o CuPOAFfaAgLiGuADMnAgCCH6AAymAgKOCmAChmAgJyDyACOlAgGmHWACriAgKWIWACclAgKqLuAEilAgLeMyACZlAgJaNiAAUoAg
 tile 47
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 7 5
+o OCAWAFBZAgACBKAA4nAgI6I+ADIlAgHGOGADukAgDaBaACPjAgBaNyAAopAgPCOKAEGnAgMWP2ACLkAg
 tile 48
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 0 6
+o GiFyAA5mAgNuI2ACVkAgKCO6AC6mAgB6PqAAXiAg
 tile 49
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 1 6
+o DWJiABymAgNKH2ACajAgNmIGACzlAgOOK+ACOlAgK+PSACflAg
 tile 50
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 2 6
+o GuBKACJlAgLaBCACXlAgAiEyACrkAgDmISAE8lAgB2JaACdiAgBqKiACqjAg
 tile 51
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 3 6
+o JmJWAAHnAgEKOOADllAgGqOSADzmAgPODGAAumAgIyEuACikAgOGIaAA/kAgIaK+AAypAgGmNGACjkAgKmNyAC/mAg
 tile 52
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 4 6
+o HuJKADskAgEWAmACTiAgLCFOACYmAgDaHeAAepAgCSL2ACSjAgIOMiACulAgCGPCACYiAg
 tile 53
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 5 6
+o L6FiAFBZAgA2CeAASiAgNyIqAAIpAgAeKqAAejAgJuA6ACHiAgCqDSAC+jAgHKLqAC4mAgPyLCACVkAg
 tile 54
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 6 6
+o DWH+ACVkAgHCJ2ACgiAgNmL+ACPiAgHCNyACLlAgJqNWACqmAg
 tile 55
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 7 6
+o DmM2AD6lAgC6JWAC1iAgLSL+ACZmAgM2MGACFlAg
 tile 56
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 0 7
+o DuIyAB0vAgBCACACglAgMqCmAC/jAgC6L+AC5kAgLaN6ACxiAgNiPaACZlAg
 tile 57
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 1 7
+o AuB2AAslAgFaNmAACoAgJ6A6AClmAgHeDOACXkAgIuI+ACdkAgCuJaACZkAgGSKCAAClAgA+LqAAioAgP+OeACilAgLeP6AC3jAg
 tile 58
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 2 7
+o BaL6AF2bAgCSJiAB9rAgFSEmACmjAgGGFuACplAgFuLWACEiAgAWP6ACWiAg
 tile 59
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 3 7
+o BWJ2ADvmAgMSMqAD+nAgPuAaACClAgGuKyACbiAgGSLKACPjAg
 tile 60
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 4 7
+o N6AKAAElAgM2DWAAhlAgBaFiAC2lAg
 tile 61
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 5 7
+o HyEKAAPmAgBaF6ACDjAgGOLiACMkAgNuOWAAGoAg
 tile 62
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 6 7
+o CqDOAEYnAgImDaAAflAgCaK6AAcqAgNqNOACzlAgKuOKACilAgMeOaAC3jAg
 tile 63
 h z KLUv/WBIEJUAAEBJREkKIEFBZgIA/nCEHlACXA
 b BAA//A
-s s1 7 7
+o IiGiAFeYAgAOKCAD4nAgMKKiAAunAgEKAWACFlAgBqBmACSlAgJWBmAAXjAgOWEiACtkAg
