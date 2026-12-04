@@ -1,1 +1,1 @@
-{"version":4,"sources":[{"id":"srce9lx9","at":[-140,68],"kind":"spring","flow":1,"solid":true,"seed":0}],"sinks":[{"id":"sinkxwq9","at":[-140,68]}]}
+{"version":4,"sources":[{"id":"srce9lx9","at":[-140,68],"kind":"spring","flow":1,"solid":true,"seed":0},{"id":"srceynw3","at":[781,-2435],"kind":"spring","flow":1,"solid":true,"seed":972},{"id":"srce065w","at":[557,-2010],"kind":"spring","flow":1,"solid":true,"seed":694}],"sinks":[{"id":"sinkxwq9","at":[-140,68]},{"id":"sink8a9z","at":[781,-2435]},{"id":"sinkcc44","at":[557,-2010]}]}
