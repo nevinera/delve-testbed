@@ -108,24 +108,6 @@
         "stock/monk",
         "stock/druid"
       ]
-    },
-    {
-      "origin": "stock/drake",
-      "spawns": [
-        {
-          "continent": "verdant",
-          "at": [
-            13030,
-            12790
-          ]
-        }
-      ],
-      "classes": [
-        "adventur",
-        "stock/knight",
-        "stock/cleric",
-        "stock/druid"
-      ]
     }
   ],
   "itemCollections": {

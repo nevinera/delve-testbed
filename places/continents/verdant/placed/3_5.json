@@ -1,0 +1,978 @@
+{
+  "version": 2,
+  "slabs": [
+    {
+      "id": "slabfedn",
+      "at": [
+        14556.34,
+        7.42,
+        20693.66
+      ],
+      "turn": [
+        60,
+        0,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "thickness": 1,
+      "surface": "woodgrain",
+      "template": "bstru089"
+    },
+    {
+      "id": "slabf7fb",
+      "at": [
+        14557.02,
+        -4.58,
+        20693.48
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "thickness": 1,
+      "surface": "logs",
+      "template": "bstru089"
+    },
+    {
+      "id": "slabrubo",
+      "at": [
+        14561.52,
+        -4.58,
+        20685.68
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "thickness": 1,
+      "surface": "logs",
+      "template": "bstru089"
+    },
+    {
+      "id": "slab477j",
+      "at": [
+        14566.02,
+        -4.58,
+        20677.89
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "thickness": 1,
+      "surface": "logs",
+      "template": "bstru089"
+    },
+    {
+      "id": "slabqjhi",
+      "at": [
+        14564.82,
+        -4.58,
+        20697.98
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "thickness": 1,
+      "surface": "logs",
+      "template": "bstru089"
+    },
+    {
+      "id": "slabfikj",
+      "at": [
+        14573.82,
+        -4.58,
+        20682.39
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "thickness": 1,
+      "surface": "logs",
+      "template": "bstru089"
+    },
+    {
+      "id": "slabkzkk",
+      "at": [
+        14572.61,
+        -4.58,
+        20702.48
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "thickness": 1,
+      "surface": "logs",
+      "template": "bstru089"
+    },
+    {
+      "id": "slabs5kg",
+      "at": [
+        14577.11,
+        -4.58,
+        20694.68
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "thickness": 1,
+      "surface": "logs",
+      "template": "bstru089"
+    },
+    {
+      "id": "slabwi1m",
+      "at": [
+        14581.61,
+        -4.58,
+        20686.89
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "thickness": 1,
+      "surface": "logs",
+      "template": "bstru089"
+    },
+    {
+      "id": "slabr66g",
+      "at": [
+        14562.49,
+        7.42,
+        20689.01
+      ],
+      "turn": [
+        60,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          5.8,
+          0
+        ],
+        [
+          5.8,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "thickness": 0.8,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slab8w21",
+      "at": [
+        14565.39,
+        7.42,
+        20683.99
+      ],
+      "turn": [
+        15,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          5.8,
+          0
+        ],
+        [
+          5.8,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "thickness": 0.8,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabbql7",
+      "at": [
+        14570.99,
+        7.42,
+        20682.49
+      ],
+      "turn": [
+        -30,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          5.8,
+          0
+        ],
+        [
+          5.8,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "thickness": 0.8,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabj87h",
+      "at": [
+        14576.01,
+        7.42,
+        20685.39
+      ],
+      "turn": [
+        -75,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          5.8,
+          0
+        ],
+        [
+          5.8,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "thickness": 0.8,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabu037",
+      "at": [
+        14577.51,
+        7.42,
+        20690.99
+      ],
+      "turn": [
+        -120,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0
+        ],
+        [
+          0.9,
+          6.5
+        ],
+        [
+          4.9,
+          6.5
+        ],
+        [
+          4.9,
+          0
+        ],
+        [
+          5.8,
+          0
+        ],
+        [
+          5.8,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "thickness": 0.8,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabfdfu",
+      "at": [
+        14574.61,
+        7.42,
+        20696.01
+      ],
+      "turn": [
+        195,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          5.8,
+          0
+        ],
+        [
+          5.8,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "thickness": 0.8,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabste9",
+      "at": [
+        14569.01,
+        7.42,
+        20697.51
+      ],
+      "turn": [
+        150,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          5.8,
+          0
+        ],
+        [
+          5.8,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "thickness": 0.8,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabv7pf",
+      "at": [
+        14563.99,
+        7.42,
+        20694.61
+      ],
+      "turn": [
+        105,
+        -90,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          5.8,
+          0
+        ],
+        [
+          5.8,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "thickness": 0.8,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slab8i27",
+      "at": [
+        14560.88,
+        14.42,
+        20688.8
+      ],
+      "turn": [
+        60,
+        -46.64,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          7.04,
+          0
+        ],
+        [
+          3.52,
+          12.38
+        ]
+      ],
+      "thickness": 0.5,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabfu6z",
+      "at": [
+        14564.4,
+        14.42,
+        20682.7
+      ],
+      "turn": [
+        15,
+        -46.64,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          7.04,
+          0
+        ],
+        [
+          3.52,
+          12.38
+        ]
+      ],
+      "thickness": 0.5,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slab9nkr",
+      "at": [
+        14571.2,
+        14.42,
+        20680.88
+      ],
+      "turn": [
+        -30,
+        -46.64,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          7.04,
+          0
+        ],
+        [
+          3.52,
+          12.38
+        ]
+      ],
+      "thickness": 0.5,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabwf92",
+      "at": [
+        14577.3,
+        14.42,
+        20684.4
+      ],
+      "turn": [
+        -75,
+        -46.64,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          7.04,
+          0
+        ],
+        [
+          3.52,
+          12.38
+        ]
+      ],
+      "thickness": 0.5,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabvx3p",
+      "at": [
+        14579.12,
+        14.42,
+        20691.2
+      ],
+      "turn": [
+        240,
+        -46.64,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          7.04,
+          0
+        ],
+        [
+          3.52,
+          12.38
+        ]
+      ],
+      "thickness": 0.5,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slab3ydf",
+      "at": [
+        14575.6,
+        14.42,
+        20697.3
+      ],
+      "turn": [
+        195,
+        -46.64,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          7.04,
+          0
+        ],
+        [
+          3.52,
+          12.38
+        ]
+      ],
+      "thickness": 0.5,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slab2mdd",
+      "at": [
+        14568.8,
+        14.42,
+        20699.12
+      ],
+      "turn": [
+        150,
+        -46.64,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          7.04,
+          0
+        ],
+        [
+          3.52,
+          12.38
+        ]
+      ],
+      "thickness": 0.5,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabanfs",
+      "at": [
+        14562.7,
+        14.42,
+        20695.6
+      ],
+      "turn": [
+        105,
+        -46.64,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          7.04,
+          0
+        ],
+        [
+          3.52,
+          12.38
+        ]
+      ],
+      "thickness": 0.5,
+      "surface": {
+        "color": "#9a8a5a",
+        "preset": "thatch"
+      },
+      "template": "bstru089"
+    },
+    {
+      "id": "slabtnl8",
+      "at": [
+        14579.66,
+        7.42,
+        20693.27
+      ],
+      "turn": [
+        240,
+        -15.94,
+        0
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          -14.56
+        ],
+        [
+          0,
+          -14.56
+        ]
+      ],
+      "thickness": 1,
+      "surface": "woodgrain",
+      "template": "bstru089"
+    }
+  ],
+  "structures": [
+    {
+      "id": "strcd4z0",
+      "structure": "bstk0052",
+      "at": [
+        14431.34,
+        3.08,
+        20705
+      ],
+      "turn": 300,
+      "template": "bfur0054",
+      "tiles": [
+        [
+          28,
+          40
+        ]
+      ]
+    },
+    {
+      "id": "strce2ca",
+      "structure": "bstk0053",
+      "at": [
+        14500,
+        3,
+        20762
+      ],
+      "turn": 0,
+      "template": "bfur0055",
+      "tiles": [
+        [
+          28,
+          40
+        ]
+      ]
+    },
+    {
+      "id": "strcvk3n",
+      "structure": "bstk0051",
+      "at": [
+        15856.18,
+        11,
+        20501.67
+      ],
+      "turn": 350,
+      "template": "bfur0053",
+      "tiles": [
+        [
+          30,
+          40
+        ],
+        [
+          31,
+          40
+        ]
+      ]
+    }
+  ]
+}
