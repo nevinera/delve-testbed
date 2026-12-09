@@ -1,0 +1,19 @@
+{
+  "id": "lktannr0",
+  "npc": "townfolk",
+  "wander": 2,
+  "vendor": {
+    "sells": ["stock/coarse-thread", "stock/fine-thread", "stock/salt", "stock/hide-cap", "stock/hide-shoulderpads", "stock/tanned-cap", "stock/tanned-shoulderpads", "stock/tanned-jerkin", "stock/tanned-bracers", "stock/tanned-gloves", "stock/tanned-belt", "stock/tanned-leggings", "stock/tanned-boots", "stock/worn-dagger", "stock/stiletto", "stock/worn-knuckles", "stock/brass-knuckles"]
+  },
+  "trains": {
+    "profession": "leatherworking",
+    "upTo": "Journeyman"
+  },
+  "name": "Bram Hollis",
+  "title": "Leatherworker",
+  "dialogue": "lktannr0",
+  "at": [15880, 30.8, 17165],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

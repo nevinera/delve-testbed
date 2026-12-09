@@ -1,0 +1,21 @@
+{
+  "id": "splkedge",
+  "area": "alkedge0",
+  "notes": "Risen dead wandering at Lakeford's western edge.",
+  "spawns": [
+    {
+      "density": 22,
+      "respawn": 120,
+      "creature": "stock/zombie",
+      "levels": [6, 7],
+      "wander": 20
+    },
+    {
+      "density": 12,
+      "respawn": 120,
+      "creature": "stock/skeleton-warrior",
+      "levels": [6, 7],
+      "wander": 20
+    }
+  ]
+}

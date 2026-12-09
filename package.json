@@ -1,0 +1,8 @@
+{
+  "slug": "testbed",
+  "kind": "world",
+  "name": "Testbed",
+  "version": "0.1.0",
+  "format": 1,
+  "dependencies": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "abbquart",
+  "npc": "keeper01",
+  "name": "Keeper Osric Pell",
+  "levels": 10,
+  "at": [13202, 28, 12912],
+  "yaw": 90,
+  "wander": 0,
+  "title": "Quartermaster",
+  "dialogue": "abbquart",
+  "vendor": {
+    "sells": ["stock/oat-cake", "stock/well-water", "stock/smoked-sausage", "stock/mint-tea", "stock/mild-spices", "stock/flour", "stock/cloth-pouch", "stock/canvas-satchel", "stock/travelers-haversack"]
+  },
+  "trains": {
+    "profession": "cooking",
+    "upTo": "Apprentice"
+  }
+}

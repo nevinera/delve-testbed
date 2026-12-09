@@ -1,0 +1,42 @@
+{
+  "id": "pgtrog01",
+  "name": "Down from the Foothills",
+  "level": 9,
+  "zone": "brackenv",
+  "giver": "pgwarden",
+  "text": {
+    "offer": "Trogs. East, in the foothills. Kill ten.",
+    "summary": "Kill 10 trog bashers in the foothills east of Greyspur Gate.",
+    "waiting": "Ten.",
+    "done": "Good."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock/trog-basher",
+      "count": 10,
+      "area": "afthtrg0",
+      "text": "Trog bashers killed",
+      "mapAreas": ["afthtrg0"]
+    }
+  ],
+  "requiredLevel": 8,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock/homespun-trousers"
+      },
+      {
+        "item": "stock/tanned-cap"
+      },
+      {
+        "item": "stock/militia-girdle"
+      },
+      {
+        "item": "stock/travelers-cloak"
+      }
+    ],
+    "xpScale": 0.97
+  },
+  "hub": "hub00003"
+}
