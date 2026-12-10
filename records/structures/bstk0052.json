@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Shell hut",
   "tags": ["home", "shore", "hut", "small"],
-  "theme": "reed",
+  "theme": "stock-structures:reed",
   "ground": "ground",
   "floors": [
     {

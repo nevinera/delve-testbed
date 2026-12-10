@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Burned town house",
   "tags": ["ruin", "burned", "house", "town"],
-  "theme": "burned-brick",
+  "theme": "stock-structures:burned-brick",
   "ground": "ground",
   "floors": [
     {

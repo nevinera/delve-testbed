@@ -26,6 +26,11 @@
       "hash": "761ed25817f9e5ba1f16ab8f73051b1cf2370258c50f7f30707fc68c1e1d9628"
     },
     {
+      "slug": "stock-structures",
+      "version": "0.1.0",
+      "hash": "31d3691cce9e6787f8e292f1a47098cc7acbf9e37314ae15a048600276786882"
+    },
+    {
       "slug": "stock-trees",
       "version": "0.2.0",
       "hash": "bbe64292d51059aafaa92c8862555aac4976da32d1620a8a621fd43a5b942fcb"

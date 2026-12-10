@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Rounding coarse",
   "ground": "ground",
-  "theme": "brick",
+  "theme": "stock-structures:brick",
   "floors": [
     {
       "id": "ground",

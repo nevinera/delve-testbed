@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Orc war tower",
   "tags": ["orc", "savage", "camp", "tower", "lookout", "hostile"],
-  "theme": "savage",
+  "theme": "stock-structures:savage",
   "ground": "ground",
   "floors": [
     {
@@ -106,7 +106,7 @@
             [10, 0],
             [-10, 0]
           ],
-          "theme": "yard"
+          "theme": "stock-structures:yard"
         }
       ],
       "areas": [
@@ -396,7 +396,7 @@
             [10, 0],
             [-10, 0]
           ],
-          "theme": "deck"
+          "theme": "stock-structures:deck"
         }
       ],
       "areas": [

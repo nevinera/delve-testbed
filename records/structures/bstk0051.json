@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Burned farmhouse",
   "tags": ["ruin", "burned", "house", "farm"],
-  "theme": "burned",
+  "theme": "stock-structures:burned",
   "ground": "ground",
   "floors": [
     {

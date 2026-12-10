@@ -5,10 +5,10 @@
   "tags": ["ship", "boat", "water", "large", "multi-story"],
   "kind": "ship",
   "hull": {
-    "shape": "carrack",
+    "shape": "stock-structures:carrack",
     "scale": 1
   },
-  "theme": "ship",
+  "theme": "stock-structures:ship",
   "ground": "deck",
   "floors": [
     {

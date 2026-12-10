@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Burned cottage",
   "tags": ["ruin", "burned", "house"],
-  "theme": "burned",
+  "theme": "stock-structures:burned",
   "ground": "ground",
   "floors": [
     {

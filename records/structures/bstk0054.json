@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Orc great hut",
   "tags": ["orc", "savage", "camp", "hut", "hostile", "large"],
-  "theme": "savage",
+  "theme": "stock-structures:savage",
   "ground": "ground",
   "floors": [
     {

@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Long reed hut",
   "tags": ["home", "fishing", "water", "hut"],
-  "theme": "reed",
+  "theme": "stock-structures:reed",
   "ground": "ground",
   "foundation": "stilts",
   "floors": [
@@ -134,7 +134,7 @@
             [-8, -8]
           ],
           "name": "Porch",
-          "theme": "deck"
+          "theme": "stock-structures:deck"
         },
         {
           "outline": [
@@ -144,7 +144,7 @@
             [-9, -38]
           ],
           "name": "Drying deck",
-          "theme": "deck"
+          "theme": "stock-structures:deck"
         }
       ],
       "areas": [
