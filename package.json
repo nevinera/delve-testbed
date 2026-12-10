@@ -4,5 +4,31 @@
   "name": "Testbed",
   "version": "0.1.0",
   "format": 1,
-  "dependencies": []
+  "dependencies": [
+    {
+      "slug": "stock-characters",
+      "version": "0.1.0",
+      "hash": "c93b57185fca1aa76eedb50278287fd79a65012e12b79b317a1dab6055b551d9"
+    },
+    {
+      "slug": "stock-music",
+      "version": "0.1.0",
+      "hash": "2b0d1eb61792080f7a561bbb6ba3ef70bec2426b89357c3677f5d4a47560a992"
+    },
+    {
+      "slug": "stock-objects",
+      "version": "0.1.0",
+      "hash": "31147ad75918e0dae64f6fb4eeafb4a6717ec9c61b70afe6ccfca4df62906ba9"
+    },
+    {
+      "slug": "stock-sounds",
+      "version": "0.1.0",
+      "hash": "761ed25817f9e5ba1f16ab8f73051b1cf2370258c50f7f30707fc68c1e1d9628"
+    },
+    {
+      "slug": "stock-trees",
+      "version": "0.1.0",
+      "hash": "470ae8eca8d7bef3acb0aaf7539833851bf1715482a217060106fd8717edebfd"
+    }
+  ]
 }
