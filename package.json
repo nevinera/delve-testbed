@@ -6,9 +6,9 @@
   "format": 1,
   "dependencies": [
     {
-      "slug": "stock-characters",
-      "version": "0.2.0",
-      "hash": "f6f2a200b1efca084dfa6078c069dfaf5664f311926d35b32870692aa1823548"
+      "slug": "stock-models",
+      "version": "0.3.0",
+      "hash": "4abd635d3aca5977f1af5f13d4230a04538c23445182685fadc0b7914a605993"
     },
     {
       "slug": "stock-music",
