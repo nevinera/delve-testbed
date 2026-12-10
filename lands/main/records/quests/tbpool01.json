@@ -21,7 +21,7 @@
   "objectPools": [
     {
       "id": "shrines",
-      "type": "built:b1656z2d",
+      "type": "stock-objects:b1656z2d",
       "show": 2,
       "spots": [
         {

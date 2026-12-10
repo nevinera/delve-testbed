@@ -13,7 +13,7 @@
   "objectives": [
     {
       "id": "a",
-      "use": "kind:built:broad007",
+      "use": "kind:stock-objects:broad007",
       "count": 4,
       "text": "Lanterns relit",
       "time": 2,

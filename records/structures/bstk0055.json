@@ -585,7 +585,7 @@
       ],
       "objects": [
         {
-          "type": "built:bfort002",
+          "type": "stock-objects:bfort002",
           "at": [5, -11],
           "yaw": 0,
           "scale": 1,

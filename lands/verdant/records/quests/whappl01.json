@@ -24,7 +24,7 @@
   "objectPools": [
     {
       "id": "windfall",
-      "type": "built:b03x7jrh",
+      "type": "stock-objects:b03x7jrh",
       "spots": [
         {
           "at": [12010, 16850],

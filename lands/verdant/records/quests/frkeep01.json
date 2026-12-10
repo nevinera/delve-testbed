@@ -24,7 +24,7 @@
   "objectPools": [
     {
       "id": "keeps",
-      "type": "built:b12n4nn4",
+      "type": "stock-objects:b12n4nn4",
       "spots": [
         {
           "at": [15745, 20428],

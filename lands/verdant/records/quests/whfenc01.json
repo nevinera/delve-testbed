@@ -13,7 +13,7 @@
   "objectives": [
     {
       "id": "a",
-      "use": "kind:built:b0iphc2d",
+      "use": "kind:stock-objects:b0iphc2d",
       "count": 5,
       "area": "awfence0",
       "text": "Fence panels mended",

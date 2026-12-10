@@ -117,7 +117,7 @@
       ],
       "objects": [
         {
-          "type": "built:bband004",
+          "type": "stock-objects:bband004",
           "at": [0, -16],
           "yaw": 0,
           "scale": 1,
@@ -196,7 +196,7 @@
           "height": 2.4
         },
         {
-          "type": "built:bband004",
+          "type": "stock-objects:bband004",
           "at": [0, -30],
           "yaw": 0,
           "scale": 1,
@@ -275,7 +275,7 @@
           "height": 2.4
         },
         {
-          "type": "built:b1suvli2",
+          "type": "stock-objects:b1suvli2",
           "at": [0, -48.5],
           "yaw": 0,
           "scale": 1,

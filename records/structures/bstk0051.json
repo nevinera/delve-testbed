@@ -266,7 +266,7 @@
       ],
       "objects": [
         {
-          "type": "built:b16e224c",
+          "type": "stock-objects:b16e224c",
           "at": [-13, -40.5],
           "yaw": 0,
           "scale": 1,
@@ -276,7 +276,7 @@
           "height": 9.1
         },
         {
-          "type": "built:b16e224c",
+          "type": "stock-objects:b16e224c",
           "at": [13.5, -40.5],
           "yaw": 0,
           "scale": 1,
@@ -286,7 +286,7 @@
           "height": 9.1
         },
         {
-          "type": "built:b16e224c",
+          "type": "stock-objects:b16e224c",
           "at": [13.5, -3.5],
           "yaw": 0,
           "scale": 1,
@@ -296,7 +296,7 @@
           "height": 9.1
         },
         {
-          "type": "built:b16e224c",
+          "type": "stock-objects:b16e224c",
           "at": [-5, -3.5],
           "yaw": 0,
           "scale": 1,
@@ -306,7 +306,7 @@
           "height": 9.1
         },
         {
-          "type": "built:b16e224c",
+          "type": "stock-objects:b16e224c",
           "at": [0, -40.5],
           "yaw": 0,
           "scale": 1,

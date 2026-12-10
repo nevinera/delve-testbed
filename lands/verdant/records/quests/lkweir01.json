@@ -24,7 +24,7 @@
   "objectPools": [
     {
       "id": "weir",
-      "type": "built:bmill002",
+      "type": "stock-objects:bmill002",
       "spots": [
         {
           "at": [16300, 16500],

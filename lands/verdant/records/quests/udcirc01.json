@@ -13,7 +13,7 @@
   "objectives": [
     {
       "id": "a",
-      "use": "kind:built:b1v52vzp",
+      "use": "kind:stock-objects:b1v52vzp",
       "count": 5,
       "area": "atowrhl0",
       "text": "Ritual stones toppled",

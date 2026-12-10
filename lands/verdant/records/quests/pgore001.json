@@ -24,7 +24,7 @@
   "objectPools": [
     {
       "id": "ore",
-      "type": "built:bcave012",
+      "type": "stock-objects:bcave012",
       "spots": [
         {
           "at": [15500, 13360],

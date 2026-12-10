@@ -131,7 +131,7 @@
       ],
       "objects": [
         {
-          "type": "built:b089lokm",
+          "type": "stock-objects:b089lokm",
           "at": [2, 0],
           "yaw": 0,
           "scale": 1,
@@ -141,7 +141,7 @@
           "height": 30
         },
         {
-          "type": "built:b089lokm",
+          "type": "stock-objects:b089lokm",
           "at": [2, 0],
           "yaw": 0,
           "scale": 1,
@@ -152,7 +152,7 @@
           "up": 30
         },
         {
-          "type": "built:b1sbv7wv",
+          "type": "stock-objects:b1sbv7wv",
           "at": [2, 0],
           "yaw": 0,
           "scale": 1,
@@ -163,7 +163,7 @@
           "up": 37.5
         },
         {
-          "type": "built:b0xd0oj7",
+          "type": "stock-objects:b0xd0oj7",
           "at": [2, 0],
           "yaw": 1.571,
           "scale": 1,
@@ -174,7 +174,7 @@
           "up": 14
         },
         {
-          "type": "built:b0xd0oj7",
+          "type": "stock-objects:b0xd0oj7",
           "at": [2, 0],
           "yaw": 1.571,
           "scale": 1,
@@ -185,7 +185,7 @@
           "up": 39
         },
         {
-          "type": "built:b0jgfmsx",
+          "type": "stock-objects:b0jgfmsx",
           "at": [2, 19.5],
           "yaw": 0,
           "scale": 1,
@@ -195,7 +195,7 @@
           "height": 22.08
         },
         {
-          "type": "built:b0jgfmsx",
+          "type": "stock-objects:b0jgfmsx",
           "at": [2, -19.5],
           "yaw": 3.142,
           "scale": 1,
@@ -205,7 +205,7 @@
           "height": 22.08
         },
         {
-          "type": "built:b0xnctnn",
+          "type": "stock-objects:b0xnctnn",
           "at": [14, 0],
           "yaw": 0,
           "scale": 1,
@@ -215,7 +215,7 @@
           "height": 4.2
         },
         {
-          "type": "built:bfort005",
+          "type": "stock-objects:bfort005",
           "at": [-28, 16],
           "yaw": 0,
           "scale": 1,
@@ -246,7 +246,7 @@
           "height": 3.96
         },
         {
-          "type": "built:bfort005",
+          "type": "stock-objects:bfort005",
           "at": [-28, -16],
           "yaw": 3.142,
           "scale": 1,
@@ -277,7 +277,7 @@
           "height": 3.96
         },
         {
-          "type": "built:bfort005",
+          "type": "stock-objects:bfort005",
           "at": [20, 16],
           "yaw": 0,
           "scale": 1,
@@ -308,7 +308,7 @@
           "height": 3.96
         },
         {
-          "type": "built:bfort005",
+          "type": "stock-objects:bfort005",
           "at": [20, -16],
           "yaw": 3.142,
           "scale": 1,
@@ -416,7 +416,7 @@
       ],
       "objects": [
         {
-          "type": "built:b1q552oi",
+          "type": "stock-objects:b1q552oi",
           "at": [-46, 0],
           "yaw": -1.571,
           "scale": 1,
@@ -426,7 +426,7 @@
           "height": 6
         },
         {
-          "type": "built:b089lokm",
+          "type": "stock-objects:b089lokm",
           "at": [-58, 0],
           "yaw": 0,
           "scale": 1,
@@ -436,7 +436,7 @@
           "height": 30
         },
         {
-          "type": "built:b0xd0oj7",
+          "type": "stock-objects:b0xd0oj7",
           "at": [-58, 0],
           "yaw": 1.571,
           "scale": 1,
@@ -447,7 +447,7 @@
           "up": 8
         },
         {
-          "type": "built:b0jgfmsx",
+          "type": "stock-objects:b0jgfmsx",
           "at": [-58, 13],
           "yaw": 0,
           "scale": 1,
@@ -457,7 +457,7 @@
           "height": 22.08
         },
         {
-          "type": "built:b0jgfmsx",
+          "type": "stock-objects:b0jgfmsx",
           "at": [-58, -13],
           "yaw": 3.142,
           "scale": 1,
@@ -523,7 +523,7 @@
       ],
       "objects": [
         {
-          "type": "built:b089lokm",
+          "type": "stock-objects:b089lokm",
           "at": [48, 0],
           "yaw": 0,
           "scale": 1,
@@ -533,7 +533,7 @@
           "height": 30
         },
         {
-          "type": "built:b089lokm",
+          "type": "stock-objects:b089lokm",
           "at": [48, 0],
           "yaw": 0,
           "scale": 1,
@@ -544,7 +544,7 @@
           "up": 30
         },
         {
-          "type": "built:b1sbv7wv",
+          "type": "stock-objects:b1sbv7wv",
           "at": [48, 0],
           "yaw": 0,
           "scale": 1,
@@ -555,7 +555,7 @@
           "up": 37.5
         },
         {
-          "type": "built:b0xd0oj7",
+          "type": "stock-objects:b0xd0oj7",
           "at": [48, 0],
           "yaw": 1.571,
           "scale": 1,
@@ -566,7 +566,7 @@
           "up": 14
         },
         {
-          "type": "built:b0xd0oj7",
+          "type": "stock-objects:b0xd0oj7",
           "at": [48, 0],
           "yaw": 1.571,
           "scale": 1,
@@ -577,7 +577,7 @@
           "up": 39
         },
         {
-          "type": "built:b0jgfmsx",
+          "type": "stock-objects:b0jgfmsx",
           "at": [48, 14],
           "yaw": 0,
           "scale": 1,
@@ -587,7 +587,7 @@
           "height": 22.08
         },
         {
-          "type": "built:b0jgfmsx",
+          "type": "stock-objects:b0jgfmsx",
           "at": [48, -14],
           "yaw": 3.142,
           "scale": 1,
@@ -597,7 +597,7 @@
           "height": 22.08
         },
         {
-          "type": "built:b18yhq6b",
+          "type": "stock-objects:b18yhq6b",
           "at": [70, 0],
           "yaw": 0,
           "scale": 1,
@@ -607,7 +607,7 @@
           "height": 10.89
         },
         {
-          "type": "built:b0pmpxzo",
+          "type": "stock-objects:b0pmpxzo",
           "at": [56, 8],
           "yaw": 0,
           "scale": 1,

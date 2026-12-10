@@ -13,7 +13,7 @@
   "objectives": [
     {
       "id": "a",
-      "use": "kind:built:b09614oq",
+      "use": "kind:stock-objects:b09614oq",
       "count": 4,
       "text": "Hornet nests smoked out",
       "time": 2,

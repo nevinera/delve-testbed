@@ -29,7 +29,7 @@
   "objectPools": [
     {
       "id": "herbs",
-      "type": "built:bwood004",
+      "type": "stock-objects:bwood004",
       "spots": [
         {
           "at": [13077.1, 12997.2],

@@ -25,7 +25,7 @@
   "objectPools": [
     {
       "id": "dream",
-      "type": "built:bcave002",
+      "type": "stock-objects:bcave002",
       "spots": [
         {
           "at": [12983, 12773.4],

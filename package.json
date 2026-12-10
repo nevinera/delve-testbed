@@ -17,8 +17,8 @@
     },
     {
       "slug": "stock-objects",
-      "version": "0.1.0",
-      "hash": "31147ad75918e0dae64f6fb4eeafb4a6717ec9c61b70afe6ccfca4df62906ba9"
+      "version": "0.2.0",
+      "hash": "987b3eae2e83724466ace14dde1203dbdd1ce4a125125c8c03a84b504fa111ed"
     },
     {
       "slug": "stock-sounds",
@@ -27,8 +27,8 @@
     },
     {
       "slug": "stock-trees",
-      "version": "0.1.0",
-      "hash": "470ae8eca8d7bef3acb0aaf7539833851bf1715482a217060106fd8717edebfd"
+      "version": "0.2.0",
+      "hash": "bbe64292d51059aafaa92c8862555aac4976da32d1620a8a621fd43a5b942fcb"
     }
   ]
 }

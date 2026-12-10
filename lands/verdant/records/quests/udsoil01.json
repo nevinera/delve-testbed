@@ -18,7 +18,7 @@
       "text": "Pouch of Barrow Earth",
       "drops": [
         {
-          "objectKind": "built:b01i0d6z",
+          "objectKind": "stock-objects:b01i0d6z",
           "area": "aswbarw0",
           "chance": 1,
           "time": 2

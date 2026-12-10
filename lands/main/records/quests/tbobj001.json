@@ -18,7 +18,7 @@
       "text": "Rune stones",
       "drops": [
         {
-          "objectKind": "built:b10n40qu",
+          "objectKind": "stock-objects:b10n40qu",
           "area": "arearock",
           "chance": 1,
           "time": 2

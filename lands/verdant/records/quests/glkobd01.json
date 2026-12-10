@@ -25,7 +25,7 @@
   "objectPools": [
     {
       "id": "deadkob",
-      "type": "built:b0nsuuc6",
+      "type": "stock-objects:b0nsuuc6",
       "spots": [
         {
           "at": [12660.3, 12485.8],
