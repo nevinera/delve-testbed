@@ -17,7 +17,7 @@
     "timpani",
     "strings"
   ],
-  "soundfont": "orchestral",
+  "soundfont": "stock-soundfonts:orchestral",
   "timing": {
     "silence": [
       120,

@@ -20,7 +20,7 @@
     "guitar",
     "clarinet"
   ],
-  "soundfont": "orchestral",
+  "soundfont": "stock-soundfonts:orchestral",
   "timing": {
     "silence": [
       120,

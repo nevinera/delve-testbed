@@ -17,7 +17,7 @@
     "horn",
     "harp"
   ],
-  "soundfont": "orchestral",
+  "soundfont": "stock-soundfonts:orchestral",
   "timing": {
     "silence": [
       90,
