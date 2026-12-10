@@ -7,33 +7,33 @@
   "dependencies": [
     {
       "slug": "stock-models",
-      "version": "0.3.0",
-      "hash": "4abd635d3aca5977f1af5f13d4230a04538c23445182685fadc0b7914a605993"
+      "version": "0.3.1",
+      "hash": "17b697b21a25ef6039b338dcdd40f66b76030268e9282a6dcf50a919c8802266"
     },
     {
       "slug": "stock-music",
-      "version": "0.2.0",
-      "hash": "90e41ef3774edab1f7cf08056c0fc114b28462126dcd069f2d63996616e9bd08"
+      "version": "0.2.1",
+      "hash": "d7561821c2230181eb6e8716b86ad282841a322de43e82f740c78d06ca13a11f"
     },
     {
       "slug": "stock-objects",
-      "version": "0.2.0",
-      "hash": "987b3eae2e83724466ace14dde1203dbdd1ce4a125125c8c03a84b504fa111ed"
+      "version": "0.2.1",
+      "hash": "1e306dbd40bd2a43c6b9ba02e999c4514e4e2505f2636fd981bb54d9cf06db98"
     },
     {
       "slug": "stock-sounds",
-      "version": "0.1.0",
-      "hash": "761ed25817f9e5ba1f16ab8f73051b1cf2370258c50f7f30707fc68c1e1d9628"
+      "version": "0.1.1",
+      "hash": "9a18174222332b2049c40c12fb480b25601efad4eecd8f3979e290d9798b65dc"
     },
     {
       "slug": "stock-structures",
-      "version": "0.1.0",
-      "hash": "31d3691cce9e6787f8e292f1a47098cc7acbf9e37314ae15a048600276786882"
+      "version": "0.1.1",
+      "hash": "807f174e4b3ffa16486fde40d9761d510d4fd58ae96560ee5c1d6f7b3dd52852"
     },
     {
       "slug": "stock-trees",
-      "version": "0.2.0",
-      "hash": "bbe64292d51059aafaa92c8862555aac4976da32d1620a8a621fd43a5b942fcb"
+      "version": "0.2.1",
+      "hash": "bfe133c754a9245c035dcf6156adae7914a650ed94119e2964b8c0acad6a6bea"
     }
   ]
 }
