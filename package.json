@@ -7,8 +7,8 @@
   "dependencies": [
     {
       "slug": "stock-characters",
-      "version": "0.1.0",
-      "hash": "c93b57185fca1aa76eedb50278287fd79a65012e12b79b317a1dab6055b551d9"
+      "version": "0.2.0",
+      "hash": "f6f2a200b1efca084dfa6078c069dfaf5664f311926d35b32870692aa1823548"
     },
     {
       "slug": "stock-music",
