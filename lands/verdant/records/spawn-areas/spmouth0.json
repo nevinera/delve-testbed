@@ -1,0 +1,28 @@
+{
+  "id": "spmouth0",
+  "area": "amouth00",
+  "notes": "Kobolds driven out of the old mine, raiding the Ashbys' stores.",
+  "spawns": [
+    {
+      "density": 12,
+      "respawn": 120,
+      "creature": "stock/kobold-runt",
+      "levels": [5, 6],
+      "wander": 20
+    },
+    {
+      "density": 12,
+      "respawn": 120,
+      "creature": "stock/kobold-spearman",
+      "levels": [5, 6],
+      "wander": 20
+    },
+    {
+      "density": 10,
+      "respawn": 120,
+      "creature": "stock/kobold-slinger",
+      "levels": [5, 6],
+      "wander": 20
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tove0001",
+  "npc": "villager",
+  "name": "Merchant Tove",
+  "levels": 10,
+  "at": [-25, 50, -25],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Vendor",
+  "vendor": {
+    "sells": ["oatcake1", "stock/mining-pick", "stock/smithing-hammer", "stock/coal", "stock/glass-vial", "stock/leaded-vial", "stock/crystal-vial", "stock/chamomile", "stock/sage", "stock/burdock", "stock/yarrow", "stock/linen-cloth", "stock/coarse-thread", "stock/skinning-knife", "stock/salt", "stock/light-leather", "stock/enchanting-vellum", "stock/copper-rod", "stock/silver-rod", "stock/spanner", "stock/copper-bar", "stock/shale", "stock/agate", "stock/fishing-pole", "fishing/painted-spoon", "stock/mild-spices"]
+  }
+}

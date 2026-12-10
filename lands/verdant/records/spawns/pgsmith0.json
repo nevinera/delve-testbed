@@ -1,0 +1,20 @@
+{
+  "id": "pgsmith0",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Hilde Ironside",
+  "title": "Smith",
+  "dialogue": "pgsmith0",
+  "lean": "feminine",
+  "at": [15666, 35.26, 13409],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock/smithing-hammer", "stock/mining-pick", "stock/battered-helm", "stock/battered-breastplate", "stock/battered-legplates", "stock/militia-helm", "stock/militia-breastplate", "stock/militia-legplates", "stock/militia-shield"]
+  },
+  "trains": {
+    "profession": "blacksmithing",
+    "upTo": "Journeyman"
+  }
+}

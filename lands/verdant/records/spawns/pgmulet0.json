@@ -1,0 +1,13 @@
+{
+  "id": "pgmulet0",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Muleteer",
+  "at": [15790, 30.5, 13470],
+  "yaw": 90,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock/smoked-sausage", "stock/mint-tea", "stock/roast-fowl", "stock/honeyed-milk"]
+  }
+}

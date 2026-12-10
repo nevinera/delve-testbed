@@ -1,0 +1,13 @@
+{
+  "id": "swnetmn1",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Net Mender",
+  "at": [17630, 3, 20520],
+  "yaw": 200,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock/fishing-pole", "stock/coarse-thread", "stock/salt"]
+  }
+}
