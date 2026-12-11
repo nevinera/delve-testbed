@@ -6,6 +6,11 @@
   "format": 1,
   "dependencies": [
     {
+      "slug": "stock-biomes",
+      "version": "0.1.0",
+      "hash": "263670755e3907fb8ac4ab5aa73ced41cc85f7443d7a801d3410a63317928ca8"
+    },
+    {
       "slug": "stock-models",
       "version": "0.3.1",
       "hash": "17b697b21a25ef6039b338dcdd40f66b76030268e9282a6dcf50a919c8802266"
@@ -27,8 +32,8 @@
     },
     {
       "slug": "stock-structures",
-      "version": "0.1.1",
-      "hash": "807f174e4b3ffa16486fde40d9761d510d4fd58ae96560ee5c1d6f7b3dd52852"
+      "version": "0.1.2",
+      "hash": "a48200561ad9e1d26e75d8272bdef8f3921bbb61a763139f0d79475a4f71bfd6"
     },
     {
       "slug": "stock-trees",
